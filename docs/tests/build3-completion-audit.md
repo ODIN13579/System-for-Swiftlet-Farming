@@ -26,7 +26,7 @@ Prior live demo evidence verified Telemetry/STORED and DB persistence. Existing 
 | B3-45 | Must | Dataset and model card | docs/ai/dataset.md / model-card.md | Weights hash and archive split provenance | ../ai/model-card.md | PARTIAL | P2/Lead: confirm licensing and source-level independence |
 | B3-46 | Could | On-demand live video | Existing offline and heartbeat pipelines | Outside current gate | Jira B3-46 | DEFERRED | P2: streaming dependency and review |
 | B3-20 | Must | Statistics and CSV | StatisticsController | PostgreSQL JSON/CSV UTC+7 oracle, CountLog and pagination regression | build3-p3-integration.md | PASS (technical) | P3: formal review |
-| B3-21 | Must | Build 3 test regression | Backend integration suite and frontend tests | 85 Maven, 16 fixtures and five isolated real browser repetitions | evidence/build3-completion-alert-dom-20261127.txt | PASS (technical) | P3: handoff and complete any separately required Build 1 scenarios |
+| B3-21 | Must | Build 3 test regression | Backend integration suite and frontend tests | 86 Maven, 23 browser fixtures, five real browser scenarios | build3-final-remediation-report.md | PASS (technical) | P3: handoff and complete any separately required Build 1 scenarios |
 | B3-22 | Must | NFR v2 | TelemetryAckPublisher / measure-build3.py | 50 clients, 150 exact IDs and five real DOM samples | nfr-build3-v2.md | PARTIAL | P3/P4: repeat ACK latency on controlled load and complete video NFR |
 | B3-23 | Must | Contract and traceability | OpenAPI, Alert contract, sequence and matrix | OpenAPI validator and internal refs check | ../api/alerts-v1.2.md | PARTIAL | P3/Lead: resolve WS optional fields, P35/P36 and contract approval |
 | B3-24 | Must | Triage, risk and freeze | Bug tracker, risk log and freeze checklist | Current engineering entries | freeze-checklist.md | PARTIAL | Lead: perform review and record formal freeze or follow-up tickets |
@@ -39,11 +39,11 @@ Prior live demo evidence verified Telemetry/STORED and DB persistence. Existing 
 | B3-15 | Should | FLOCK_DROP | DailyEntryAudit coverage only | Backend coverage checks | ../api/alerts-v1.2.md | DEFERRED | Lead/GV: P35/P36 and multi-camera decision |
 | B3-16 | Should | Role reassignment | HouseMembershipController | Immediate scope and old credential tests | ../api/alerts-v1.2.md | PASS (technical) | P4: formal review |
 | B3-17 | Should | Cleanup and query tuning | SnapshotCleanup / migration V11 | Snapshot lifecycle and access regression | ../api/alerts-v1.2.md | PARTIAL | P4: retention approval and measured history EXPLAIN |
-| B3-50 | Must | Alert Center | Alerts / AlertSession | Five real PREDATOR deliveries, scope/reconnect fixtures | evidence/build3-completion-alert-dom-20261127.txt | PARTIAL | P5: live Wokwi, real UI workflow and error cases |
+| B3-50 | Must | Alert Center | Alerts / AlertSession | Predator realtime, private image, two workflow transitions and history on QA; fixtures cover errors, scope and reconnect | build3-final-remediation-report.md | PARTIAL | P5/P1: live Wokwi and full-ticket review |
 | B3-51 | Must | Browser Notification | browserNotifications / AlertSession | Fixture grant, denial, toggle, dedup and wrong House | Playwright build3.spec.ts | PARTIAL | P5: native browser notification evidence |
-| B3-52 | Must | Dashboard v3 and CountLog | Dashboard / DashboardAlerts / AiCounts | Offline counts, browser scope tests and demo SQL | ../ai/eval-v2.md | PARTIAL | P2/P5: real AI clip-to-CountLog-to-DOM match and five-image check |
-| B3-53 | Must | Reports and CSV | Reports / StatisticsController | SQL/API/CSV Backend assertions, browser request fixture | build3-p3-integration.md | PARTIAL | P3/P5: real browser chart/API/CSV matching data set |
-| B3-54 | Must | Admin UI/profile | AdminUsers / Profile | Backend auth and browser 401 fixture | full-source-local-integration.md | PARTIAL | P5/P4: real browser Admin/Owner/Viewer matrix |
+| B3-52 | Must | Dashboard v3 and CountLog | Dashboard / DashboardAlerts / AiCounts | Sample-02 CountLog replay and five newest readable images verified on QA | build3-final-remediation-report.md | PARTIAL | P2/P5: operator demo with current live inputs and review |
+| B3-53 | Must | Reports and CSV | Reports / StatisticsController | Real Edge + PostgreSQL hourly SQL/DOM/JSON/CSV match; daily and pagination Backend coverage | build3-final-remediation-report.md | PARTIAL | P3/P5: daily, empty, error and pagination in full real-browser demo |
+| B3-54 | Must | Admin UI/profile | AdminUsers / Profile | Real Edge ADMIN, OWNER and House VIEWER workflow; disabled login, password rotation and 403 | build3-final-remediation-report.md | PASS (technical) | P5/P4: formal review |
 | B3-55 | Should | Responsive and UX flow | Frontend layout | 360/768/1024/1440 fixture | Playwright build3.spec.ts | PARTIAL | P5: test with 3–5 actual participants |
 | B3-56 | Could | Live video frontend | Depends on B3-46 | Outside current gate | Jira B3-56 | DEFERRED | P5: after B3-46 |
 
@@ -90,3 +90,21 @@ Lead/GV decisions and open acceptance items are tracked above and in the [bug tr
 ## AI follow-up 2026-11-28
 
 B3-40, B3-43, B3-44 and B3-45 remain PARTIAL. The follow-up distinguishes the two counting clips, adds frame overlays and review candidates, audits cross-split near matches, and provides a negative-video rate tool. See [AI follow-up report and Jira status](../ai/build3-ai-fix-report.md).
+
+## QA follow-up 2026-11-29
+
+- Playwright on Edge ran both real Backend scenarios successfully. In the predator scenario, Alert 3 reached the Alerts DOM 88 ms after its recorded creation time. The already open Dashboard displayed the linked JPEG with the same image bytes returned by the authenticated API.
+- The CountLog scenario replayed the [sample-02 inference values](evidence/build3-ai-fix-20261128/countlog-exact-dom.json) in an isolated QA time window. Inference was run in the earlier evaluation. For camera 5, the POST returned 201, the open Dashboard received `ai.count.updated` and showed 0 Entry, 0 Exit and 15 Detect without navigation or reload. An identical POST returned 200 with the original ID. The authenticated GET returned one record, and PostgreSQL returned the single row below. The QA period is a test window for Dashboard queries.
+
+```text
+id|device_id|period_start|period_end|entry_count|exit_count|detect_count|aggregation_type
+1|5|2026-11-29 03:00:00+00|2026-11-29 04:00:00+00|0|0|15|HOURLY
+```
+
+The replay can be repeated with `npx playwright test tests/build3-real.spec.ts --workers=1` from `frontend`. Point `BUILD3_E2E_BACKEND`, the frontend API and WebSocket origins at the same isolated QA Backend. Provide `BUILD3_E2E_PASSWORD` and `BUILD3_E2E_AI_KEY` for that environment before running.
+
+## QA follow-up 2026-11-30
+
+Branch `integration/full-system-local`, starting HEAD `b2cd3f6639796ada4017860f1e74689f90e511fb`. The original DOCX was checked in Downloads. See the [remediation report](build3-final-remediation-report.md) for the date-specific test matrix, operator checks and remaining acceptance evidence.
+
+The final validation session adds an isolated Wokwi-compatible build, three real MQTT fixture-to-React measurements and per-event JVM ACK stage timings. This closes the earlier IoT DOM measurement gap for the QA fixtures. Wokwi runtime and the release gate remain open. [Final validation scope](build3-final-remediation-report.md#xác-minh-cuối-wokwi-ai-và-nfr)

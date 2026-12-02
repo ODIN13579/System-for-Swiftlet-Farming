@@ -1422,6 +1422,86 @@ paths:
       x-api-spec-status: PROPOSED_NEEDS_REVIEW
       description: Design endpoint for BUILD, subject to validation, authorization and cross-review as documented in
         DSN-09.
+  /api/ai/snapshots:
+    post:
+      operationId: uploadPredatorSnapshot
+      security:
+      - aiServiceKey: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [camera_id, file]
+              properties:
+                camera_id: {type: integer, format: int64, minimum: 1}
+                file: {type: string, format: binary, description: JPEG or PNG up to 300 KiB}
+      responses:
+        '201':
+          description: Stored private evidence. The response includes snapshot_id.
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '413':
+          description: Image exceeds the upload limit.
+  /api/ai/events:
+    post:
+      operationId: createPredatorEvent
+      security:
+      - aiServiceKey: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [event_id, camera_id, species, confidence, snapshot_id]
+              properties:
+                event_id: {type: string, minLength: 1, maxLength: 150}
+                camera_id: {type: integer, format: int64, minimum: 1}
+                species: {type: string, minLength: 1, maxLength: 100}
+                confidence: {type: number, minimum: 0, maximum: 1}
+                snapshot_id: {type: integer, format: int64, minimum: 1}
+      responses:
+        '200':
+          description: An identical event_id replay returned the existing event.
+        '201':
+          description: New event stored. Alert creation is subject to Zone deduplication.
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '409':
+          description: The event_id already exists with different content.
+  /api/snapshots/{id}:
+    get:
+      operationId: readPrivateSnapshot
+      security:
+      - bearerAuth: []
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: {type: integer, format: int64}
+      responses:
+        '200':
+          description: Original image bytes for a user with House READ access.
+          headers:
+            Cache-Control:
+              schema: {type: string, example: 'private, no-store'}
+          content:
+            image/jpeg:
+              schema: {type: string, format: binary}
+            image/png:
+              schema: {type: string, format: binary}
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
   /api/v1/alerts:
     get:
       x-build104-implemented: false
@@ -1452,6 +1532,13 @@ paths:
           - NEW
           - IN_PROGRESS
           - RESOLVED
+      - name: hasSnapshot
+        in: query
+        required: false
+        description: Filter to alerts with a linked Snapshot. Reading image bytes still requires authenticated access.
+        schema:
+          type: boolean
+          default: false
       - *id001
       - *id002
       responses:
@@ -2987,12 +3074,40 @@ components:
         id:
           type: integer
           format: int64
+        houseId:
+          type: integer
+          format: int64
         zoneId:
           type: integer
           format: int64
+        deviceId:
+          type: integer
+          format: int64
+          nullable: true
         anomalyEventId:
           type: integer
           format: int64
+          nullable: true
+        snapshotId:
+          type: integer
+          format: int64
+          nullable: true
+        species:
+          type: string
+          nullable: true
+        confidence:
+          type: number
+          nullable: true
+          minimum: 0
+          maximum: 1
+        detectedAt:
+          type: string
+          format: date-time
+          nullable: true
+          description: Time recorded by the Backend when it accepted the AI event.
+        cameraName:
+          type: string
+          nullable: true
         type:
           type: string
         level:
@@ -3005,6 +3120,10 @@ components:
           type: string
           format: date-time
         handledAt:
+          type: string
+          nullable: true
+          format: date-time
+        clearedAt:
           type: string
           nullable: true
           format: date-time

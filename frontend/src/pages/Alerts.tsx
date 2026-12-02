@@ -21,6 +21,7 @@ import {
   type AlertStatus,
   type Zone,
 } from '../services/api'
+import AlertSnapshot from '../components/AlertSnapshot'
 import { useAlertSession } from '../components/AlertSession'
 import {
   requestNotificationPermission,
@@ -93,14 +94,12 @@ export default function Alerts({ alertId }: { alertId?: number }) {
 
   const [selectedAlert, setSelectedAlert] = useState<AlertRecord | null>(null)
   const [history, setHistory] = useState<AlertHistory[]>([])
-  const [snapshotUrl, setSnapshotUrl] = useState<string | null>(null)
 
   const [loadingAlerts, setLoadingAlerts] = useState(false)
   const [loadingDetail, setLoadingDetail] = useState(false)
   const [savingStatus, setSavingStatus] = useState(false)
   const [pageError, setPageError] = useState('')
   const [detailError, setDetailError] = useState('')
-  const [snapshotError, setSnapshotError] = useState('')
   const [notificationPermission, setNotificationPermission] =
     useState<NotificationPermission | 'unsupported'>(() => {
       if (!('Notification' in window)) return 'unsupported'
@@ -230,37 +229,6 @@ export default function Alerts({ alertId }: { alertId?: number }) {
     if (alertId !== undefined) void loadDetail(alertId)
     return () => detailRequest.current?.abort()
   }, [alertId, loadDetail])
-
-  useEffect(() => {
-    let cancelled = false
-    let objectUrl: string | null = null
-
-    setSnapshotUrl(null)
-    setSnapshotError('')
-
-    if (!selectedAlert?.snapshotId) return
-
-    async function loadSnapshot(snapshotId: number) {
-      try {
-        const blob = await api.getSnapshotBlob(snapshotId)
-        if (cancelled) return
-
-        objectUrl = URL.createObjectURL(blob)
-        setSnapshotUrl(objectUrl)
-      } catch (error) {
-        if (!cancelled) {
-          setSnapshotError(errorMessage(error))
-        }
-      }
-    }
-
-    void loadSnapshot(selectedAlert.snapshotId)
-
-    return () => {
-      cancelled = true
-      if (objectUrl) URL.revokeObjectURL(objectUrl)
-    }
-  }, [selectedAlert?.snapshotId])
 
   const filteredAlerts = useMemo(() => {
     const keyword = search.trim().toLocaleLowerCase('vi-VN')
@@ -622,17 +590,25 @@ export default function Alerts({ alertId }: { alertId?: number }) {
                 <strong>{selectedZoneName}</strong>
               </div>
               <div>
-                <span>Thiết bị ID</span>
-                <strong>{selectedAlert.deviceId ?? '—'}</strong>
+                <span>{selectedAlert.type === 'PREDATOR' ? 'Camera' : 'Thiết bị ID'}</span>
+                <strong>{selectedAlert.cameraName ?? selectedAlert.deviceId ?? '—'}</strong>
               </div>
               <div>
                 <span>Thời gian ghi nhận</span>
-                <strong>{formatDate(selectedAlert.createdAt)}</strong>
+                <strong>{formatDate(selectedAlert.detectedAt ?? selectedAlert.createdAt)}</strong>
               </div>
               <div>
                 <span>Thời gian tiếp nhận</span>
                 <strong>{formatDate(selectedAlert.handledAt)}</strong>
               </div>
+              <div>
+                <span>Nhà yến</span>
+                <strong>{houses.find(house => house.id === selectedAlert.houseId)?.name ?? selectedAlert.houseId}</strong>
+              </div>
+              {selectedAlert.species && <div><span>Loài thiên địch</span><strong>{selectedAlert.species}</strong></div>}
+              {selectedAlert.confidence != null && (
+                <div><span>Độ tin cậy</span><strong>{new Intl.NumberFormat('vi-VN', { style: 'percent', maximumFractionDigits: 2 }).format(selectedAlert.confidence)}</strong></div>
+              )}
             </div>
 
             <div className="alert-detail-description">
@@ -642,22 +618,9 @@ export default function Alerts({ alertId }: { alertId?: number }) {
 
             <div className="alert-detail-description">
               <h3>Ảnh bằng chứng</h3>
-              {snapshotUrl ? (
-                <img
-                  src={snapshotUrl}
-                  alt={`Ảnh bằng chứng của cảnh báo ${selectedAlert.id}`}
-                  style={{
-                    display: 'block',
-                    maxWidth: '100%',
-                    maxHeight: 360,
-                    objectFit: 'contain',
-                    borderRadius: 8,
-                  }}
-                />
-              ) : snapshotError ? (
-                <p>{snapshotError}</p>
-              ) : selectedAlert.snapshotId ? (
-                <p>Đang tải ảnh bằng chứng...</p>
+              {selectedAlert.snapshotId ? (
+                <AlertSnapshot key={selectedAlert.id + ':' + selectedAlert.snapshotId}
+                  id={selectedAlert.snapshotId} alertId={selectedAlert.id} />
               ) : (
                 <p>Sự kiện này không có ảnh bằng chứng được liên kết.</p>
               )}

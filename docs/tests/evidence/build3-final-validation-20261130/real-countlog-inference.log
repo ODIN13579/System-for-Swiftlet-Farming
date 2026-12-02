@@ -1,0 +1,21 @@
+2026-11-30 17:05:29,144 INFO \u0110ang t\u1ea3i m� h�nh YOLOv8...
+2026-11-30 17:05:29,315 INFO B\u1eaft \u0111\u1ea7u x\u1eed l� video...
+2026-11-30 17:05:29,316 INFO Video: D:\New_folder\System-for-Swiftlet-Farming\ai\samples\sample-02.mp4
+2026-11-30 17:05:29,316 INFO \u0110\u1ed9 ph�n gi\u1ea3i: 568x320
+2026-11-30 17:05:29,316 INFO FPS g\u1ed1c c\u1ee7a video: 29.97
+2026-11-30 17:05:29,316 INFO Counting line (pixels): (284.0, 40.0, 284.0, 280.0)
+2026-11-30 17:05:29,316 INFO K�ch th\u01b0\u1edbc YOLO: 320
+2026-11-30 17:05:29,317 INFO Thi\u1ebft b\u1ecb x\u1eed l�: CPU
+2026-11-30 17:39:13,985 INFO \u0110� x\u1eed l� 100 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:22,002 INFO \u0110� x\u1eed l� 200 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:24,875 INFO \u0110� x\u1eed l� 300 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:27,868 INFO \u0110� x\u1eed l� 400 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:31,109 INFO \u0110� x\u1eed l� 500 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:33,530 INFO \u0110� x\u1eed l� 600 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:37,707 INFO \u0110� x\u1eed l� 700 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:41,527 INFO \u0110� x\u1eed l� 800 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:44,338 INFO \u0110� x\u1eed l� 900 frame | ENTRY=0 | EXIT=0
+2026-11-30 17:39:44,811 INFO K\u1ebft qu\u1ea3: ENTRY=0 EXIT=0 tracking IDs=15
+2026-11-30 17:39:44,811 INFO CountLog: {"deviceId": 2, "periodStart": "2026-11-30T09:00:00.000000Z", "periodEnd": "2026-11-30T10:00:00.000000Z", "entryCount": 0, "exitCount": 0, "detectCount": 15, "aggregationType": "HOURLY", "processedAt": "2026-11-30T10:39:44.810508Z"}
+2026-11-30 17:39:44,811 INFO Video \u0111\u1ea7u ra: C:\Users\ACER\AppData\Local\Temp\swiftletcare-final-validation\countlog-run-cdeb7e26-f829-4e50-954e-14dab9419c1d\annotated.mp4
+2026-11-30 17:39:47,275 INFO G\u1eedi CountLog th�nh c�ng: HTTP 201; response={"id":1,"deviceId":2,"periodStart":"2026-11-30T09:00:00Z","periodEnd":"2026-11-30T10:00:00Z","entryCount":0,"exitCount":0,"detectCount":15,"aggregationType":"HOURLY","processedAt":"2026-11-30T10:39:44.810508Z"}

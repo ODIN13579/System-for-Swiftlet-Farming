@@ -14,6 +14,11 @@ import time
 
 
 MQTT_TOPICS = ("heartbeat", "telemetry", "telemetry_ack", "state", "events")
+CONTROL_TOPICS = ("command", "command_ack", "cfg", "cfg_ack")
+
+
+def mqtt_topics(args):
+    return MQTT_TOPICS + CONTROL_TOPICS if args.include_control else MQTT_TOPICS
 RESOURCE_UPTIME = re.compile(rb"\[RESOURCE\].*\buptime_ms=(\d+)")
 BOOT_REASON = re.compile(rb"\[BOOT\].*\breset_reason=(\d+)")
 
@@ -100,7 +105,7 @@ def write_mqtt_record(output, status, record, received_monotonic):
 def capture_paho(args, output, status):
     import paho.mqtt.client as mqtt
 
-    topics = [f"{args.topic_base.rstrip('/')}/{kind}" for kind in MQTT_TOPICS]
+    topics = [f"{args.topic_base.rstrip('/')}/{kind}" for kind in mqtt_topics(args)]
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, reconnect_on_failure=False)
     count = 0
     failure = None
@@ -156,7 +161,8 @@ def capture_paho(args, output, status):
 def capture_mqtt(args, output, status):
     command = [args.mosquitto_sub, "-h", args.host, "-p", str(args.port),
                "-q", "1", "-R", "-d", "-F", r"%t\t%x"]
-    for suffix in MQTT_TOPICS:
+    suffixes = mqtt_topics(args)
+    for suffix in suffixes:
         command.extend(("-t", args.topic_base.rstrip("/") + "/" + suffix))
     if args.count:
         command.extend(("-C", str(args.count)))
@@ -196,7 +202,7 @@ def capture_mqtt(args, output, status):
                 if "\t" not in line:
                     codes = mqtt_suback(line)
                     if codes is not None:
-                        if len(codes) != len(MQTT_TOPICS) or any(code not in (0, 1, 2) for code in codes):
+                        if len(codes) != len(suffixes) or any(code not in (0, 1, 2) for code in codes):
                             raise OSError(f"broker refused MQTT subscriptions: {codes}")
                         subscribed = True
                         status.record("subscribed", subscriber_pid=subscriber.pid, granted_qos=codes)
@@ -259,6 +265,8 @@ def main():
     mqtt.add_argument("--host", default="127.0.0.1")
     mqtt.add_argument("--port", type=int, default=1883)
     mqtt.add_argument("--topic-base", required=True)
+    mqtt.add_argument("--include-control", action="store_true",
+                      help="Also capture command/config requests and acknowledgements")
     mqtt.add_argument("--count", type=int, help="Stop after this many messages")
     mqtt.add_argument("--idle-seconds", type=float, default=180,
                       help="Fail on this many seconds without a payload (diagnostic, not a Jira limit)")

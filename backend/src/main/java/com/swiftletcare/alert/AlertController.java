@@ -47,6 +47,10 @@ public class AlertController {
     Long deviceId,
     Long anomalyEventId,
     Long snapshotId,
+    String species,
+    Double confidence,
+    Instant detectedAt,
+    String cameraName,
     String type,
     String level,
     Status status,
@@ -69,9 +73,16 @@ public class AlertController {
       " from swiftletcare.alerts a"
       + " join swiftletcare.zones z on z.id=a.zone_id";
 
+  private static final String EVIDENCE_COLUMNS =
+      ", e.species,e.confidence,e.detected_at,c.name as camera_name";
+  private static final String EVIDENCE_JOINS =
+      " left join swiftletcare.anomaly_events e on a.type='PREDATOR' and e.id=a.anomaly_event_id"
+      + " left join swiftletcare.devices c on c.id=e.device_id and c.zone_id=a.zone_id";
+
   private static final RowMapper<Alert> MAPPER = (rs, index) -> {
     Timestamp handled = rs.getTimestamp("handled_at");
     Timestamp cleared = rs.getTimestamp("cleared_at");
+    Timestamp detected = rs.getTimestamp("detected_at");
     return new Alert(
         rs.getLong("id"),
         rs.getLong("house_id"),
@@ -79,6 +90,10 @@ public class AlertController {
         rs.getObject("device_id", Long.class),
         rs.getObject("anomaly_event_id", Long.class),
         rs.getObject("snapshot_id", Long.class),
+        rs.getString("species"),
+        rs.getObject("confidence", Double.class),
+        detected == null ? null : detected.toInstant(),
+        rs.getString("camera_name"),
         rs.getString("type"),
         rs.getString("level"),
         Status.valueOf(rs.getString("status")),
@@ -111,6 +126,7 @@ public class AlertController {
       @RequestParam(required = false) Long zoneId,
       @RequestParam(required = false) Status status,
       @RequestParam(required = false) Level level,
+      @RequestParam(defaultValue = "false") boolean hasSnapshot,
       @RequestParam(defaultValue = "0") int page,
       @RequestParam(defaultValue = "20") int size
   ) {
@@ -152,6 +168,7 @@ public class AlertController {
       alertFilter += " and a.level=?";
       alertArgs.add(level.name());
     }
+    if (hasSnapshot) alertFilter += " and a.snapshot_id is not null";
 
     List<Object> countArgs = new ArrayList<>(zoneArgs);
     countArgs.addAll(alertArgs);
@@ -172,6 +189,7 @@ public class AlertController {
     // each Zone's first offset + size rows in the same order.
     var items = db.query("""
         select a.*,z.house_id
+        """ .stripTrailing() + EVIDENCE_COLUMNS + "\n" + """
         from swiftletcare.zones z
         cross join lateral (
           select a.* from swiftletcare.alerts a
@@ -180,7 +198,7 @@ public class AlertController {
           order by a.created_at desc,a.id desc
           limit ?
         ) a
-        """ + zoneFilter + "\n" + """
+        """ + EVIDENCE_JOINS + zoneFilter + "\n" + """
         order by a.created_at desc,a.id desc
         limit ? offset ?
         """, MAPPER, pageArgs.toArray());
@@ -196,7 +214,7 @@ public class AlertController {
 
   private Alert lookup(long id, boolean lock) {
     String sql =
-        "select a.*,z.house_id" + ALERT_FROM
+        "select a.*,z.house_id" + EVIDENCE_COLUMNS + ALERT_FROM + EVIDENCE_JOINS
             + " where a.id=?"
             + (lock ? " for update of a" : "");
 

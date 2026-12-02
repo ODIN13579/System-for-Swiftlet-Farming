@@ -80,7 +80,7 @@ final class TelemetryAckPublisher implements AutoCloseable {
     }
     pending.put(key, new Pending(payload));
     queued.increment();
-    log.debug("Telemetry ACK queued eventId={} pending={}", eventId, pending.size());
+    log.debug("Telemetry ACK queued eventId={} pending={} queuedNs={}", eventId, pending.size(), System.nanoTime());
   }
 
   synchronized void tick(long now) {
@@ -112,11 +112,15 @@ final class TelemetryAckPublisher implements AutoCloseable {
     if ((ack.attempts > 0 && now - ack.retryAt < 0) || !client.isConnected()) return;
 
     ack.attempts++;
+    int attempt = ack.attempts;
     var completion = new CompletableFuture<Throwable>();
+    long publishStartedNs = System.nanoTime();
     try {
       var token = client.publish(key.topic(), ack.payload, 1, false, null, new IMqttActionListener() {
         @Override public void onSuccess(IMqttToken ignored) {
+          long pubAckNs = System.nanoTime();
           completion.complete(null);
+          log.debug("Telemetry ACK PUBACK eventId={} attempt={} pubAckNs={}", key.eventId(), attempt, pubAckNs);
         }
 
         @Override public void onFailure(IMqttToken ignored, Throwable failure) {
@@ -127,8 +131,8 @@ final class TelemetryAckPublisher implements AutoCloseable {
       ack.publishedAt = now;
       ack.slowReported = false;
       published.increment();
-      log.debug("Telemetry ACK published to Paho eventId={} messageId={} attempt={}",
-          key.eventId(), token.getMessageId(), ack.attempts);
+      log.debug("Telemetry ACK published to Paho eventId={} messageId={} attempt={} publishStartedNs={} publishReturnedNs={}",
+          key.eventId(), token.getMessageId(), attempt, publishStartedNs, System.nanoTime());
     } catch (MqttException failure) {
       failed(key, ack, now, failure);
     }

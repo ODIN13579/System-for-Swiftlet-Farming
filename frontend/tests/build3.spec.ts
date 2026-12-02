@@ -65,6 +65,94 @@ const noticeCount = (page: Page) => page.evaluate(() =>
   (window as unknown as { notices: unknown[] }).notices.length,
 )
 
+for (const status of [403, 404, 0, 401]) {
+  test('Predator snapshot handles ' + (status || 'network failure'), async ({ page }) => {
+    const qa = await setup(page)
+    const predator = { ...alert, type: 'PREDATOR', snapshotId: 12 }
+    await page.route('**/api/v1/alerts/42', route => route.fulfill({ json: predator }))
+    let failure = status
+    await page.route('**/api/snapshots/12', route => {
+      expect(route.request().headers().authorization).toBe('Bearer browser-test-token')
+      if (!failure) return route.abort()
+      return route.fulfill({ status: failure, body: 'QA' })
+    })
+    qa.publish()
+    await page.getByRole('button', { name: /Cảnh báo & AI Events/ }).click()
+    await page.locator('[data-alert-id="42"]').getByRole('button').click()
+    if (status === 401) {
+      await expect(page.locator('#login-password')).toBeVisible()
+      return
+    }
+
+    const dialog = page.getByRole('dialog')
+    const message = status === 403 ? 'Bạn không có quyền xem ảnh bằng chứng này.'
+      : status === 404 ? 'Không tìm thấy ảnh bằng chứng.'
+        : 'Không tải được ảnh bằng chứng. Hãy kiểm tra kết nối và thử lại.'
+    await expect(dialog.getByText(message)).toBeVisible()
+    await expect(dialog.locator('img')).toHaveCount(0)
+    await expect(dialog.getByText('Loài thiên địch')).toHaveCount(0)
+    await expect(dialog.getByText('Độ tin cậy')).toHaveCount(0)
+    if (status === 0) {
+      failure = 404
+      await dialog.getByRole('button', { name: 'Thử tải lại ảnh' }).click()
+      await expect(dialog.getByText('Không tìm thấy ảnh bằng chứng.')).toBeVisible()
+    }
+  })
+}
+
+const pixel = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+WjFcAAAAASUVORK5CYII='
+
+test('Dashboard fills five slots with readable snapshots after a failed newest image', async ({ page }) => {
+  const qa = await setup(page)
+  await expect(page.getByText('Chưa có ảnh bằng chứng để hiển thị.')).toBeVisible()
+  await page.route('**/api/v1/alerts?*', async route => {
+    const query = new URL(route.request().url()).searchParams
+    if (!query.has('hasSnapshot')) return route.fallback()
+    const items = query.get('page') === '0' ? [48] : [47, 46, 45, 44, 43, 42]
+    return route.fulfill({ json: {
+      items: items.map(id => ({ ...alert, id, type: 'PREDATOR', snapshotId: id })),
+      page: { totalPages: 2 },
+    } })
+  })
+  await page.route('**/api/snapshots/*', route => route.request().url().endsWith('/48')
+    ? route.fulfill({ status: 404 })
+    : route.fulfill({ contentType: 'image/png', body: Buffer.from(pixel, 'base64') }))
+  qa.publish()
+  const gallery = page.getByRole('heading', { name: 'Ảnh bất thường gần đây' }).locator('xpath=../..')
+  await expect(gallery.locator('img')).toHaveCount(5)
+  await expect(gallery.locator('img').first()).toHaveAttribute('alt', 'Ảnh bất thường của cảnh báo 47')
+  await expect(gallery.locator('img').last()).toHaveAttribute('alt', 'Ảnh bất thường của cảnh báo 43')
+})
+
+test('Changing predator evidence revokes the previous object URL', async ({ page }) => {
+  const qa = await setup(page)
+  await page.evaluate(() => {
+    const revoked: string[] = []
+    const original = URL.revokeObjectURL.bind(URL)
+    URL.revokeObjectURL = url => { revoked.push(url); original(url) }
+    Object.assign(window, { revoked })
+  })
+  let snapshotId = 12
+  await page.route('**/api/v1/alerts/42', route => route.fulfill({ json: { ...alert, type: 'PREDATOR', snapshotId } }))
+  await page.route('**/api/snapshots/*', route =>
+    route.fulfill({ contentType: 'image/png', body: Buffer.from(pixel, 'base64') }))
+  qa.publish()
+  await page.getByRole('button', { name: /Cảnh báo & AI Events/ }).click()
+  const row = page.locator('[data-alert-id="42"]').getByRole('button')
+  await row.click()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.locator('img')).toBeVisible()
+  const previous = await dialog.locator('img').getAttribute('src')
+  await dialog.locator('.alert-modal-close').click()
+  await expect.poll(() => page.evaluate(() =>
+    (window as unknown as { revoked: string[] }).revoked,
+  )).toContain(previous)
+  snapshotId = 13
+  await row.click()
+  await expect(dialog.locator('img')).toBeVisible()
+  await expect(dialog.locator('img')).not.toHaveAttribute('src', previous!)
+})
+
 test('Zone configuration distinguishes an uninitialized zone from a routing 404', async ({ page }) => {
   await setup(page)
   let missingCode = 'RESOURCE_NOT_FOUND'

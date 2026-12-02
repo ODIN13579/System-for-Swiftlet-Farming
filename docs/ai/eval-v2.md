@@ -39,4 +39,12 @@ The current 87-image run reproduced the original box metrics. The first 80 frame
 
 ## Split and negative-video follow-up
 
+### Rà soát ngày 30/11/2026
+
+Chạy lại offline 80/997 frame của clip rat bằng checkpoint `combined_4class_v1`, CPU, `imgsz=640`, gate ba frame và cooldown 60 giây theo media clock. Nguồn 1280×720, 30 FPS. Lượt chạy mất 18,56 giây end-to-end, khoảng 4,31 frame/giây gồm khởi động và ghi overlay. Có 0 track và 0 event trong outbox. Đây là kiểm tra smoke đoạn đầu và phép đo throughput offline. Không có upload, phép đo RAM/CPU theo thời gian, hoặc số liệu mạng trong lượt này. Kết quả full clip trước đó vẫn cho thấy xuất hiện ứng viên rat muộn sau một event snake, bị cooldown chặn. [Log và cấu hình lượt chạy](../tests/evidence/build3-final-validation-20261130/)
+
+Gán nhãn từ video gốc theo [CSV ground truth](bird-count-ground-truth.csv). Chốt video, độ phân giải, FPS, counting line, chiều ENTRY và phạm vi frame trước khi xem đầu ra hai model. Mỗi crossing đã duyệt có frame, timestamp, hướng và người duyệt. Ghi riêng phạm vi đã duyệt nếu cả clip có 0 crossing. [Overlay và danh sách ứng viên](../tests/evidence/build3-ai-followup-20261128/) để soát nhanh sau khi gán nhãn độc lập. Chưa có nhãn xác nhận, nên sai số và MAE vẫn NOT TESTED.
+
+Lượt AI QA chạy mới toàn bộ `sample-02.mp4` (914 frame, 568×320, 29,97 FPS, `swiftlet_v1`, imgsz 320, line (284,40)–(284,280)). Python gửi HOURLY 09:00–10:00 UTC và nhận HTTP 201. Camera 2, CountLog 1, **0 ENTRY / 0 EXIT / 15 DETECT** khớp [PostgreSQL](../tests/evidence/build3-final-validation-20261130/real-countlog-postgres.csv), [REST](../tests/evidence/build3-final-validation-20261130/real-countlog-result.json) và [Edge](../tests/evidence/build3-final-validation-20261130/real-countlog-dom.json). Khung giờ là kỳ fixture QA. Host có gián đoạn đồng hồ/quá trình trong lúc inference nên không dùng wall time của lượt này cho benchmark.
+
 The renewed 87-image run reproduced the box metrics. Independent source split has not been established: the near-match audit includes neighboring frames of the same named source video across train/test (for example Swiftlet_DJI_0303_MP4) and across validation/test. This is a source-level contamination signal despite zero exact byte and decoded-pixel matches. Keep the full-87 scores as archive results only. See [split audit](../tests/evidence/build3-ai-followup-20261128/split-audit.json) and [follow-up runbook](build3-ai-fix-report.md).

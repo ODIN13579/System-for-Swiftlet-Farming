@@ -232,7 +232,7 @@ function App() {
         
         <section className="page-content">
           {activePage === 'dashboard' && (
-            <Dashboard onNavigateToAlerts={() => navigate('alerts')} />
+            <Dashboard onNavigateToAlerts={() => navigate('alerts')} onOpenAlert={openAlert} />
           )}
           {activePage === 'environment' && <Devices />}
           {activePage === 'houses' && <Houses />}

@@ -191,6 +191,10 @@ export type AlertRecord = {
   deviceId: number | null
   anomalyEventId: number | null
   snapshotId: number | null
+  species?: string | null
+  confidence?: number | null
+  detectedAt?: string | null
+  cameraName?: string | null
   type: string
   level: AlertLevel
   status: AlertStatus
@@ -560,6 +564,7 @@ export const api = {
       zoneId?: number
       status?: AlertStatus
       level?: AlertLevel
+      hasSnapshot?: boolean
       page?: number
       size?: number
     } = {},
@@ -576,6 +581,7 @@ export const api = {
     }
     if (filters.status) params.set('status', filters.status)
     if (filters.level) params.set('level', filters.level)
+    if (filters.hasSnapshot) params.set('hasSnapshot', 'true')
 
     return request<ListResponse<AlertRecord>>(
       `/api/v1/alerts?${params}`,

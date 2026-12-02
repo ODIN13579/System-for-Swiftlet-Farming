@@ -1,0 +1,17 @@
+{
+  "countLogId": 1,
+  "cameraId": 2,
+  "rest": {
+    "id": 1,
+    "deviceId": 2,
+    "periodStart": "2026-11-30T09:00:00Z",
+    "periodEnd": "2026-11-30T10:00:00Z",
+    "entryCount": 0,
+    "exitCount": 0,
+    "detectCount": 15,
+    "aggregationType": "HOURLY",
+    "processedAt": "2026-11-30T10:39:44.810508Z"
+  },
+  "wallSeconds": 2062.4669919,
+  "videoSha256": "5300143111A79A0F2B6AAD2199ECD2D1C6051268D6612E7F009FE2DA912DED49"
+}

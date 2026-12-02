@@ -1,0 +1,500 @@
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.044928+00:00", "device_id": "B3P3-QA-01"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.060103+00:00", "device_id": "B3P3-QA-02"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.075920+00:00", "device_id": "B3P3-QA-03"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.091385+00:00", "device_id": "B3P3-QA-04"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.094601+00:00", "device_id": "B3P3-QA-05"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.122154+00:00", "device_id": "B3P3-QA-06"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.138197+00:00", "device_id": "B3P3-QA-07"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.153458+00:00", "device_id": "B3P3-QA-08"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.169523+00:00", "device_id": "B3P3-QA-09"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.185027+00:00", "device_id": "B3P3-QA-10"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.187660+00:00", "device_id": "B3P3-QA-11"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.201509+00:00", "device_id": "B3P3-QA-12"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.216317+00:00", "device_id": "B3P3-QA-13"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.230597+00:00", "device_id": "B3P3-QA-14"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.246754+00:00", "device_id": "B3P3-QA-15"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.251509+00:00", "device_id": "B3P3-QA-16"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.278209+00:00", "device_id": "B3P3-QA-17"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.281703+00:00", "device_id": "B3P3-QA-18"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.307581+00:00", "device_id": "B3P3-QA-19"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.324061+00:00", "device_id": "B3P3-QA-20"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.328225+00:00", "device_id": "B3P3-QA-21"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.354276+00:00", "device_id": "B3P3-QA-22"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.358078+00:00", "device_id": "B3P3-QA-23"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.361090+00:00", "device_id": "B3P3-QA-24"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.385345+00:00", "device_id": "B3P3-QA-25"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.388806+00:00", "device_id": "B3P3-QA-26"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.391954+00:00", "device_id": "B3P3-QA-27"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.417529+00:00", "device_id": "B3P3-QA-28"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.431999+00:00", "device_id": "B3P3-QA-29"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.447949+00:00", "device_id": "B3P3-QA-30"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.454986+00:00", "device_id": "B3P3-QA-31"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.461100+00:00", "device_id": "B3P3-QA-32"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.478964+00:00", "device_id": "B3P3-QA-33"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.484651+00:00", "device_id": "B3P3-QA-34"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.488846+00:00", "device_id": "B3P3-QA-35"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.493947+00:00", "device_id": "B3P3-QA-36"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.498386+00:00", "device_id": "B3P3-QA-37"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.524033+00:00", "device_id": "B3P3-QA-38"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.528642+00:00", "device_id": "B3P3-QA-39"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.533347+00:00", "device_id": "B3P3-QA-40"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.536925+00:00", "device_id": "B3P3-QA-41"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.541296+00:00", "device_id": "B3P3-QA-42"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.569892+00:00", "device_id": "B3P3-QA-43"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.572544+00:00", "device_id": "B3P3-QA-44"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.575526+00:00", "device_id": "B3P3-QA-45"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.600486+00:00", "device_id": "B3P3-QA-46"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.603364+00:00", "device_id": "B3P3-QA-47"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.605671+00:00", "device_id": "B3P3-QA-48"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.631342+00:00", "device_id": "B3P3-QA-49"}
+{"kind": "device_connected", "utc": "2026-11-30T09:58:38.633700+00:00", "device_id": "B3P3-QA-50"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.633801+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-0", "topic": "swiftletcare/1/1/B3P3-QA-01/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639044+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-1", "topic": "swiftletcare/1/1/B3P3-QA-02/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639211+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-2", "topic": "swiftletcare/1/1/B3P3-QA-03/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639425+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-3", "topic": "swiftletcare/1/1/B3P3-QA-04/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639533+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-4", "topic": "swiftletcare/1/1/B3P3-QA-05/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639661+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-5", "topic": "swiftletcare/1/1/B3P3-QA-06/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639760+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-6", "topic": "swiftletcare/1/1/B3P3-QA-07/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.639854+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-7", "topic": "swiftletcare/1/1/B3P3-QA-08/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.640004+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-8", "topic": "swiftletcare/1/1/B3P3-QA-09/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.640096+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-9", "topic": "swiftletcare/1/1/B3P3-QA-10/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.640273+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-10", "topic": "swiftletcare/1/1/B3P3-QA-11/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.640790+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-1", "elapsed_ms": 1.6838}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.641001+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-11", "topic": "swiftletcare/1/1/B3P3-QA-12/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.641172+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-12", "topic": "swiftletcare/1/1/B3P3-QA-13/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.641479+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-0", "elapsed_ms": 7.6426}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.641624+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-13", "topic": "swiftletcare/1/1/B3P3-QA-14/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.641856+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-2", "elapsed_ms": 2.6141}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.642016+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-14", "topic": "swiftletcare/1/1/B3P3-QA-15/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.642270+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-15", "topic": "swiftletcare/1/1/B3P3-QA-16/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.642493+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-3", "elapsed_ms": 2.9405}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.642787+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-16", "topic": "swiftletcare/1/1/B3P3-QA-17/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.643029+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-4", "elapsed_ms": 3.4594}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.643183+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-17", "topic": "swiftletcare/1/1/B3P3-QA-18/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.643497+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-5", "elapsed_ms": 3.7979}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.643700+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-18", "topic": "swiftletcare/1/1/B3P3-QA-19/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.643983+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-9", "elapsed_ms": 3.8577}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.644191+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-19", "topic": "swiftletcare/1/1/B3P3-QA-20/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.644511+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-8", "elapsed_ms": 4.4708}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.644661+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-20", "topic": "swiftletcare/1/1/B3P3-QA-21/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.644823+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-21", "topic": "swiftletcare/1/1/B3P3-QA-22/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.644965+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-7", "elapsed_ms": 5.0794}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.645178+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-22", "topic": "swiftletcare/1/1/B3P3-QA-23/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.645305+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-23", "topic": "swiftletcare/1/1/B3P3-QA-24/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.645489+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-24", "topic": "swiftletcare/1/1/B3P3-QA-25/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.645796+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-6", "elapsed_ms": 5.8345}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.646016+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-25", "topic": "swiftletcare/1/1/B3P3-QA-26/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.646310+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-10", "elapsed_ms": 6.007}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.646493+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-26", "topic": "swiftletcare/1/1/B3P3-QA-27/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.646761+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-12", "elapsed_ms": 5.5302}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.646948+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-27", "topic": "swiftletcare/1/1/B3P3-QA-28/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.647213+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-11", "elapsed_ms": 6.1834}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.647352+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-28", "topic": "swiftletcare/1/1/B3P3-QA-29/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.647607+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-13", "elapsed_ms": 5.9632}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.647906+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-29", "topic": "swiftletcare/1/1/B3P3-QA-30/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.648076+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-14", "elapsed_ms": 6.0382}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.648234+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-30", "topic": "swiftletcare/1/1/B3P3-QA-31/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.648643+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-15", "elapsed_ms": 6.0608}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.648803+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-31", "topic": "swiftletcare/1/1/B3P3-QA-32/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.649074+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-16", "elapsed_ms": 6.2513}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.649267+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-32", "topic": "swiftletcare/1/1/B3P3-QA-33/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.649481+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-33", "topic": "swiftletcare/1/1/B3P3-QA-34/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.649738+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-17", "elapsed_ms": 6.4022}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.649848+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-34", "topic": "swiftletcare/1/1/B3P3-QA-35/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.650145+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-18", "elapsed_ms": 6.4083}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.650310+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-35", "topic": "swiftletcare/1/1/B3P3-QA-36/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.650619+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-19", "elapsed_ms": 6.4064}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.650812+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-36", "topic": "swiftletcare/1/1/B3P3-QA-37/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.651093+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-37", "topic": "swiftletcare/1/1/B3P3-QA-38/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.651385+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-21", "elapsed_ms": 6.3423}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.651628+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-38", "topic": "swiftletcare/1/1/B3P3-QA-39/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.651825+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-39", "topic": "swiftletcare/1/1/B3P3-QA-40/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.652102+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-20", "elapsed_ms": 7.2422}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.652268+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-40", "topic": "swiftletcare/1/1/B3P3-QA-41/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.652513+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-23", "elapsed_ms": 7.1758}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.652726+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-41", "topic": "swiftletcare/1/1/B3P3-QA-42/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.653052+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-22", "elapsed_ms": 7.8373}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.653286+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-42", "topic": "swiftletcare/1/1/B3P3-QA-43/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.653470+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-24", "elapsed_ms": 7.9562}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.653632+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-43", "topic": "swiftletcare/1/1/B3P3-QA-44/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.653811+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-25", "elapsed_ms": 7.774}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.654008+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-44", "topic": "swiftletcare/1/1/B3P3-QA-45/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.654165+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-45", "topic": "swiftletcare/1/1/B3P3-QA-46/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.654323+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-26", "elapsed_ms": 7.8115}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.654431+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-46", "topic": "swiftletcare/1/1/B3P3-QA-47/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.654682+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-47", "topic": "swiftletcare/1/1/B3P3-QA-48/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.654866+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-27", "elapsed_ms": 7.8936}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.655028+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-48", "topic": "swiftletcare/1/1/B3P3-QA-49/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.655303+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-28", "elapsed_ms": 7.9213}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.655436+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-49", "topic": "swiftletcare/1/1/B3P3-QA-50/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.655667+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-0", "topic": "swiftletcare/1/1/B3P3-QA-01/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.655923+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-29", "elapsed_ms": 7.8339}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.656075+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-1", "topic": "swiftletcare/1/1/B3P3-QA-02/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.656308+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-30", "elapsed_ms": 8.0523}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.656473+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-2", "topic": "swiftletcare/1/1/B3P3-QA-03/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.656692+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-31", "elapsed_ms": 7.8667}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.656882+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-3", "topic": "swiftletcare/1/1/B3P3-QA-04/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.657152+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-32", "elapsed_ms": 7.8606}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.657340+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-4", "topic": "swiftletcare/1/1/B3P3-QA-05/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.657558+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-5", "topic": "swiftletcare/1/1/B3P3-QA-06/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.657875+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-33", "elapsed_ms": 8.1815}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.658118+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-6", "topic": "swiftletcare/1/1/B3P3-QA-07/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.658408+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-34", "elapsed_ms": 8.5295}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.658585+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-7", "topic": "swiftletcare/1/1/B3P3-QA-08/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.658783+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-35", "elapsed_ms": 8.4496}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.658919+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-8", "topic": "swiftletcare/1/1/B3P3-QA-09/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.659158+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-36", "elapsed_ms": 8.3691}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.659282+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-9", "topic": "swiftletcare/1/1/B3P3-QA-10/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.659548+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-10", "topic": "swiftletcare/1/1/B3P3-QA-11/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.659805+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-37", "elapsed_ms": 8.6789}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.659920+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-11", "topic": "swiftletcare/1/1/B3P3-QA-12/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.660217+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-38", "elapsed_ms": 8.5612}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.660426+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-12", "topic": "swiftletcare/1/1/B3P3-QA-13/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.660685+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-39", "elapsed_ms": 8.833}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.660888+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-13", "topic": "swiftletcare/1/1/B3P3-QA-14/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.661155+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-40", "elapsed_ms": 8.8628}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.661322+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-14", "topic": "swiftletcare/1/1/B3P3-QA-15/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.661546+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-41", "elapsed_ms": 8.7969}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.661735+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-15", "topic": "swiftletcare/1/1/B3P3-QA-16/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.662023+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-42", "elapsed_ms": 8.7046}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.662323+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-16", "topic": "swiftletcare/1/1/B3P3-QA-17/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.662509+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-43", "elapsed_ms": 8.7798}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.662682+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-17", "topic": "swiftletcare/1/1/B3P3-QA-18/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.662925+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-45", "elapsed_ms": 8.7308}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.663084+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-18", "topic": "swiftletcare/1/1/B3P3-QA-19/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.663357+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-44", "elapsed_ms": 9.3213}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.663485+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-19", "topic": "swiftletcare/1/1/B3P3-QA-20/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.663759+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-46", "elapsed_ms": 9.2837}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.663974+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-20", "topic": "swiftletcare/1/1/B3P3-QA-21/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.664266+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-47", "elapsed_ms": 9.4568}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.664387+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-21", "topic": "swiftletcare/1/1/B3P3-QA-22/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.664593+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-48", "elapsed_ms": 9.5381}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.664701+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-22", "topic": "swiftletcare/1/1/B3P3-QA-23/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.665034+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-49", "elapsed_ms": 9.5692}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.665270+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-23", "topic": "swiftletcare/1/1/B3P3-QA-24/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.665528+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-0", "elapsed_ms": 9.8351}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.665701+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-24", "topic": "swiftletcare/1/1/B3P3-QA-25/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.665990+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-1", "elapsed_ms": 9.7985}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.666145+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-25", "topic": "swiftletcare/1/1/B3P3-QA-26/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.666314+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-2", "elapsed_ms": 9.815}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.666611+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-26", "topic": "swiftletcare/1/1/B3P3-QA-27/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.666830+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-3", "elapsed_ms": 9.9208}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.667163+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-27", "topic": "swiftletcare/1/1/B3P3-QA-28/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.667386+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-5", "elapsed_ms": 9.7997}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.667573+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-28", "topic": "swiftletcare/1/1/B3P3-QA-29/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.667840+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-4", "elapsed_ms": 10.3446}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.668073+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-29", "topic": "swiftletcare/1/1/B3P3-QA-30/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.668232+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-30", "topic": "swiftletcare/1/1/B3P3-QA-31/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.668451+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-31", "topic": "swiftletcare/1/1/B3P3-QA-32/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.668678+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-6", "elapsed_ms": 10.5318}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.669436+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-32", "topic": "swiftletcare/1/1/B3P3-QA-33/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.669590+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-33", "topic": "swiftletcare/1/1/B3P3-QA-34/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.669660+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-34", "topic": "swiftletcare/1/1/B3P3-QA-35/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.669804+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-7", "elapsed_ms": 11.1823}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.670157+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-35", "topic": "swiftletcare/1/1/B3P3-QA-36/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.670407+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-36", "topic": "swiftletcare/1/1/B3P3-QA-37/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.670647+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-9", "elapsed_ms": 11.3288}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.670941+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-37", "topic": "swiftletcare/1/1/B3P3-QA-38/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.671167+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-8", "elapsed_ms": 12.2149}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.671313+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-38", "topic": "swiftletcare/1/1/B3P3-QA-39/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.671482+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-39", "topic": "swiftletcare/1/1/B3P3-QA-40/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.671657+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-40", "topic": "swiftletcare/1/1/B3P3-QA-41/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.671946+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-10", "elapsed_ms": 12.1967}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.672268+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-41", "topic": "swiftletcare/1/1/B3P3-QA-42/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.672514+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-11", "elapsed_ms": 12.5192}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.672787+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-42", "topic": "swiftletcare/1/1/B3P3-QA-43/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.672942+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-12", "elapsed_ms": 12.4986}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.673139+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-43", "topic": "swiftletcare/1/1/B3P3-QA-44/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.673374+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-13", "elapsed_ms": 12.4613}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.673669+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-14", "elapsed_ms": 12.3183}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.673904+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-44", "topic": "swiftletcare/1/1/B3P3-QA-45/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.674051+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-45", "topic": "swiftletcare/1/1/B3P3-QA-46/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.674128+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-46", "topic": "swiftletcare/1/1/B3P3-QA-47/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.674461+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-15", "elapsed_ms": 12.4694}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.674627+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-47", "topic": "swiftletcare/1/1/B3P3-QA-48/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.674778+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-48", "topic": "swiftletcare/1/1/B3P3-QA-49/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.674963+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-16", "elapsed_ms": 12.5338}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.675143+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-49", "topic": "swiftletcare/1/1/B3P3-QA-50/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.675424+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-18", "elapsed_ms": 12.3156}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.675606+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-0", "topic": "swiftletcare/1/1/B3P3-QA-01/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.675759+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-17", "elapsed_ms": 13.0567}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.675895+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-1", "topic": "swiftletcare/1/1/B3P3-QA-02/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.676149+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-19", "elapsed_ms": 12.6481}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.676320+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-2", "topic": "swiftletcare/1/1/B3P3-QA-03/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.676458+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-3", "topic": "swiftletcare/1/1/B3P3-QA-04/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.676657+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-20", "elapsed_ms": 12.5458}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.676889+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-4", "topic": "swiftletcare/1/1/B3P3-QA-05/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.677070+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-21", "elapsed_ms": 12.662}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.677330+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-5", "topic": "swiftletcare/1/1/B3P3-QA-06/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.677728+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-22", "elapsed_ms": 12.7504}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.677938+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-6", "topic": "swiftletcare/1/1/B3P3-QA-07/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.678215+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-23", "elapsed_ms": 12.924}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.678370+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-7", "topic": "swiftletcare/1/1/B3P3-QA-08/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.678623+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-24", "elapsed_ms": 12.8978}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.678815+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-8", "topic": "swiftletcare/1/1/B3P3-QA-09/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.678989+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-9", "topic": "swiftletcare/1/1/B3P3-QA-10/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.679152+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-25", "elapsed_ms": 12.9835}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.679459+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-10", "topic": "swiftletcare/1/1/B3P3-QA-11/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.679712+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-11", "topic": "swiftletcare/1/1/B3P3-QA-12/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.680019+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-26", "elapsed_ms": 13.2304}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.680216+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-12", "topic": "swiftletcare/1/1/B3P3-QA-13/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.680488+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-27", "elapsed_ms": 13.2143}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.680619+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-13", "topic": "swiftletcare/1/1/B3P3-QA-14/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.680843+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-14", "topic": "swiftletcare/1/1/B3P3-QA-15/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.681139+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-15", "topic": "swiftletcare/1/1/B3P3-QA-16/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.681370+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-28", "elapsed_ms": 13.6874}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.681659+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-16", "topic": "swiftletcare/1/1/B3P3-QA-17/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.681888+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-30", "elapsed_ms": 13.5285}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.682052+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-17", "topic": "swiftletcare/1/1/B3P3-QA-18/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.682223+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-18", "topic": "swiftletcare/1/1/B3P3-QA-19/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.682553+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-19", "topic": "swiftletcare/1/1/B3P3-QA-20/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.682770+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-20", "topic": "swiftletcare/1/1/B3P3-QA-21/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.682905+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-29", "elapsed_ms": 14.2352}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.683163+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-21", "topic": "swiftletcare/1/1/B3P3-QA-22/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.683384+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-31", "elapsed_ms": 14.8183}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.683553+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-22", "topic": "swiftletcare/1/1/B3P3-QA-23/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.683721+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-34", "elapsed_ms": 14.0312}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.683937+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-23", "topic": "swiftletcare/1/1/B3P3-QA-24/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.684227+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-32", "elapsed_ms": 14.7675}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.684398+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-24", "topic": "swiftletcare/1/1/B3P3-QA-25/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.684713+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-33", "elapsed_ms": 14.9624}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.684879+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-25", "topic": "swiftletcare/1/1/B3P3-QA-26/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.685131+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-35", "elapsed_ms": 14.8168}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.685465+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-36", "elapsed_ms": 15.0375}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.685593+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-26", "topic": "swiftletcare/1/1/B3P3-QA-27/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.685716+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-37", "elapsed_ms": 14.7037}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.685863+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-27", "topic": "swiftletcare/1/1/B3P3-QA-28/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.686135+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-38", "elapsed_ms": 14.7888}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.686391+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-28", "topic": "swiftletcare/1/1/B3P3-QA-29/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.686604+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-39", "elapsed_ms": 14.9936}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.686717+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-29", "topic": "swiftletcare/1/1/B3P3-QA-30/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.686917+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-40", "elapsed_ms": 15.2401}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.687088+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-30", "topic": "swiftletcare/1/1/B3P3-QA-31/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.687325+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-41", "elapsed_ms": 15.0374}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.687402+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-31", "topic": "swiftletcare/1/1/B3P3-QA-32/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.687549+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-32", "topic": "swiftletcare/1/1/B3P3-QA-33/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.687734+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-42", "elapsed_ms": 14.9176}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.687973+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-33", "topic": "swiftletcare/1/1/B3P3-QA-34/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.688149+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-43", "elapsed_ms": 14.9855}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.688377+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-34", "topic": "swiftletcare/1/1/B3P3-QA-35/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.688520+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-45", "elapsed_ms": 14.4434}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.688769+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-35", "topic": "swiftletcare/1/1/B3P3-QA-36/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.688966+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-44", "elapsed_ms": 15.0457}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.689145+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-36", "topic": "swiftletcare/1/1/B3P3-QA-37/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.689381+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-46", "elapsed_ms": 15.2212}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.689520+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-37", "topic": "swiftletcare/1/1/B3P3-QA-38/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.689728+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-48", "elapsed_ms": 14.9287}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.689877+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-38", "topic": "swiftletcare/1/1/B3P3-QA-39/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.690126+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-47", "elapsed_ms": 15.3232}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.690285+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-39", "topic": "swiftletcare/1/1/B3P3-QA-40/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.690422+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-40", "topic": "swiftletcare/1/1/B3P3-QA-41/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.690675+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-49", "elapsed_ms": 15.4974}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.690852+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-41", "topic": "swiftletcare/1/1/B3P3-QA-42/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.691176+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-0", "elapsed_ms": 15.3867}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.691319+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-42", "topic": "swiftletcare/1/1/B3P3-QA-43/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.691605+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-1", "elapsed_ms": 15.5311}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.691886+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-43", "topic": "swiftletcare/1/1/B3P3-QA-44/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.692124+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-3", "elapsed_ms": 15.6404}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.692233+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-44", "topic": "swiftletcare/1/1/B3P3-QA-45/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.692447+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-2", "elapsed_ms": 16.101}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.692568+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-45", "topic": "swiftletcare/1/1/B3P3-QA-46/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.692851+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-4", "elapsed_ms": 15.8314}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.692946+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-46", "topic": "swiftletcare/1/1/B3P3-QA-47/telemetry"}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.693142+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-47", "topic": "swiftletcare/1/1/B3P3-QA-48/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.693366+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-5", "elapsed_ms": 15.8929}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.693581+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-48", "topic": "swiftletcare/1/1/B3P3-QA-49/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.693851+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-6", "elapsed_ms": 15.8884}
+{"kind": "publish", "utc": "2026-11-30T09:58:38.694028+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-49", "topic": "swiftletcare/1/1/B3P3-QA-50/telemetry"}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694218+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-7", "elapsed_ms": 15.8251}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694465+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-8", "elapsed_ms": 15.6312}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694593+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-9", "elapsed_ms": 15.5894}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694668+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-10", "elapsed_ms": 15.2052}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694731+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-11", "elapsed_ms": 15.0132}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694781+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-14", "elapsed_ms": 13.9322}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694835+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-13", "elapsed_ms": 14.213}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694905+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-12", "elapsed_ms": 14.682}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.694968+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-15", "elapsed_ms": 13.8246}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695022+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-16", "elapsed_ms": 13.3615}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695074+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-17", "elapsed_ms": 13.0206}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695117+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-18", "elapsed_ms": 12.8885}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695159+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-20", "elapsed_ms": 12.3841}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695204+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-19", "elapsed_ms": 12.6441}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695247+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-21", "elapsed_ms": 12.0805}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695290+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-22", "elapsed_ms": 11.7337}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695330+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-23", "elapsed_ms": 11.39}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695369+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-24", "elapsed_ms": 10.97}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695408+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-25", "elapsed_ms": 10.5264}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695447+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-26", "elapsed_ms": 9.8509}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695486+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-27", "elapsed_ms": 9.6227}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695525+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-28", "elapsed_ms": 9.1345}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695577+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-29", "elapsed_ms": 8.8569}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695626+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-31", "elapsed_ms": 8.219}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695671+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-30", "elapsed_ms": 8.5785}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695714+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-32", "elapsed_ms": 8.1597}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695760+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-33", "elapsed_ms": 7.7846}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695803+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-34", "elapsed_ms": 7.4223}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695846+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-35", "elapsed_ms": 7.0772}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695886+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-36", "elapsed_ms": 6.7387}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695924+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-37", "elapsed_ms": 6.4014}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.695962+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-39", "elapsed_ms": 5.673}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696000+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-40", "elapsed_ms": 5.5734}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696037+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-38", "elapsed_ms": 6.1558}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696076+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-41", "elapsed_ms": 5.2207}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696115+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-42", "elapsed_ms": 4.792}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696171+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-43", "elapsed_ms": 4.2825}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696217+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-44", "elapsed_ms": 3.9809}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696257+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-45", "elapsed_ms": 3.6877}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696296+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-46", "elapsed_ms": 3.3456}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696339+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-47", "elapsed_ms": 3.1913}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696381+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-48", "elapsed_ms": 2.8016}
+{"kind": "broker_observed", "utc": "2026-11-30T09:58:38.696421+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-49", "elapsed_ms": 2.3928}
+{"kind": "stored", "utc": "2026-11-30T09:58:39.284542+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-1", "elapsed_ms": 645.4591}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.077421+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-0", "elapsed_ms": 3443.584}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.100460+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-2", "elapsed_ms": 3461.2168}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.133615+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-3", "elapsed_ms": 3494.1606}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.166756+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-4", "elapsed_ms": 3527.1896}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.188482+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-5", "elapsed_ms": 3548.7917}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.210641+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-9", "elapsed_ms": 3570.4602}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.245352+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-8", "elapsed_ms": 3605.3168}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.268410+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-7", "elapsed_ms": 3628.5126}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.290958+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-6", "elapsed_ms": 3651.1489}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.316114+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-10", "elapsed_ms": 3675.793}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.339993+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-12", "elapsed_ms": 3698.7404}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.363533+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-11", "elapsed_ms": 3722.4643}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.387782+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-13", "elapsed_ms": 3746.1051}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.410736+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-14", "elapsed_ms": 3768.6672}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.434475+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-15", "elapsed_ms": 3792.1477}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.460414+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-16", "elapsed_ms": 3817.5671}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.483782+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-17", "elapsed_ms": 3840.5435}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.509660+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-18", "elapsed_ms": 3865.6844}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.532536+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-19", "elapsed_ms": 3888.2316}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.555601+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-21", "elapsed_ms": 3910.7197}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.578002+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-20", "elapsed_ms": 3933.2664}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.600796+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-23", "elapsed_ms": 3955.4294}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.624330+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-22", "elapsed_ms": 3979.0891}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.646995+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-24", "elapsed_ms": 4001.3489}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.670278+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-25", "elapsed_ms": 4024.2008}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.694279+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-26", "elapsed_ms": 4047.7289}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.717391+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-27", "elapsed_ms": 4070.3523}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.740359+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-28", "elapsed_ms": 4092.9504}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.763300+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-29", "elapsed_ms": 4115.3306}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.786975+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-30", "elapsed_ms": 4138.6525}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.809732+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-31", "elapsed_ms": 4160.875}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.840871+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-32", "elapsed_ms": 4191.5479}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.864890+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-33", "elapsed_ms": 4215.352}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.887749+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-34", "elapsed_ms": 4237.8447}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.912663+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-35", "elapsed_ms": 4262.3017}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.934795+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-36", "elapsed_ms": 4283.9739}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.959358+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-37", "elapsed_ms": 4308.1971}
+{"kind": "stored", "utc": "2026-11-30T09:58:42.981948+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-38", "elapsed_ms": 4330.2601}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.003481+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-39", "elapsed_ms": 4351.5985}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.027605+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-40", "elapsed_ms": 4375.2811}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.051204+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-41", "elapsed_ms": 4398.403}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.073681+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-42", "elapsed_ms": 4420.3571}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.097652+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-43", "elapsed_ms": 4443.959}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.119106+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-45", "elapsed_ms": 4464.8886}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.144044+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-44", "elapsed_ms": 4489.982}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.168938+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-46", "elapsed_ms": 4514.4177}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.190922+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-47", "elapsed_ms": 4536.1818}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.213996+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-48", "elapsed_ms": 4558.907}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.237715+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-0-49", "elapsed_ms": 4582.2204}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.258725+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-0", "elapsed_ms": 4602.9999}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.281532+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-1", "elapsed_ms": 4625.2744}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.304661+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-2", "elapsed_ms": 4648.1281}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.340621+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-3", "elapsed_ms": 4683.6937}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.363698+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-5", "elapsed_ms": 4706.096}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.385532+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-4", "elapsed_ms": 4728.1642}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.407467+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-6", "elapsed_ms": 4749.3193}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.428806+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-7", "elapsed_ms": 4770.1937}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.452310+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-9", "elapsed_ms": 4792.9682}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.475058+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-8", "elapsed_ms": 4816.0783}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.496945+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-10", "elapsed_ms": 4837.3463}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.521209+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-11", "elapsed_ms": 4861.233}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.545390+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-12", "elapsed_ms": 4884.907}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.568866+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-13", "elapsed_ms": 4907.9202}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.593731+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-14", "elapsed_ms": 4932.3486}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.614896+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-15", "elapsed_ms": 4953.1106}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.636916+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-16", "elapsed_ms": 4974.5229}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.661104+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-18", "elapsed_ms": 4997.9649}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.684504+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-17", "elapsed_ms": 5021.7658}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.709601+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-19", "elapsed_ms": 5046.0525}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.734565+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-20", "elapsed_ms": 5070.5366}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.756405+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-21", "elapsed_ms": 5091.9593}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.779991+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-22", "elapsed_ms": 5115.2397}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.803660+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-23", "elapsed_ms": 5138.2911}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.827675+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-24", "elapsed_ms": 5161.9093}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.851075+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-25", "elapsed_ms": 5184.8737}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.874996+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-26", "elapsed_ms": 5208.3316}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.898739+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-27", "elapsed_ms": 5231.5187}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.920351+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-28", "elapsed_ms": 5252.7288}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.943893+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-30", "elapsed_ms": 5275.5981}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.966955+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-29", "elapsed_ms": 5298.821}
+{"kind": "stored", "utc": "2026-11-30T09:58:43.990021+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-31", "elapsed_ms": 5321.5125}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.012637+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-34", "elapsed_ms": 5342.914}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.035246+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-32", "elapsed_ms": 5365.7549}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.058186+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-33", "elapsed_ms": 5388.5408}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.081294+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-35", "elapsed_ms": 5411.0797}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.103135+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-36", "elapsed_ms": 5432.6759}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.124915+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-37", "elapsed_ms": 5453.9261}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.146617+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-38", "elapsed_ms": 5475.2503}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.169987+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-39", "elapsed_ms": 5498.4493}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.194061+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-40", "elapsed_ms": 5522.3506}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.217728+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-41", "elapsed_ms": 5545.406}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.239863+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-42", "elapsed_ms": 5566.5469}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.263453+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-43", "elapsed_ms": 5590.2425}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.285726+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-45", "elapsed_ms": 5611.6266}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.310017+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-44", "elapsed_ms": 5636.0582}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.331795+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-46", "elapsed_ms": 5657.6082}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.356211+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-48", "elapsed_ms": 5681.3651}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.379216+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-47", "elapsed_ms": 5704.5226}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.401971+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-1-49", "elapsed_ms": 5726.7701}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.426064+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-0", "elapsed_ms": 5750.3984}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.447934+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-1", "elapsed_ms": 5771.9734}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.470693+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-3", "elapsed_ms": 5794.1279}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.492372+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-2", "elapsed_ms": 5815.9497}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.515585+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-4", "elapsed_ms": 5838.6171}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.538453+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-5", "elapsed_ms": 5861.0655}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.563138+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-6", "elapsed_ms": 5885.1399}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.587138+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-7", "elapsed_ms": 5908.7082}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.611009+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-8", "elapsed_ms": 5932.1531}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.632002+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-9", "elapsed_ms": 5952.9803}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.655042+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-10", "elapsed_ms": 5975.5493}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.677565+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-11", "elapsed_ms": 5997.8033}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.700579+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-14", "elapsed_ms": 6019.7037}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.723180+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-13", "elapsed_ms": 6042.5267}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.744192+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-12", "elapsed_ms": 6063.9454}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.766683+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-15", "elapsed_ms": 6085.5165}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.788999+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-16", "elapsed_ms": 6107.3181}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.812069+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-17", "elapsed_ms": 6129.9941}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.835064+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-18", "elapsed_ms": 6152.7942}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.859194+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-20", "elapsed_ms": 6176.3606}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.880871+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-19", "elapsed_ms": 6198.278}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.902992+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-21", "elapsed_ms": 6219.7912}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.925183+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-22", "elapsed_ms": 6241.5575}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.949245+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-23", "elapsed_ms": 6265.2522}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.972969+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-24", "elapsed_ms": 6288.5064}
+{"kind": "stored", "utc": "2026-11-30T09:58:44.994680+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-25", "elapsed_ms": 6309.7444}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.019200+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-26", "elapsed_ms": 6333.5449}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.043093+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-27", "elapsed_ms": 6357.1713}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.066093+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-28", "elapsed_ms": 6379.6214}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.088470+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-29", "elapsed_ms": 6401.6921}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.112674+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-31", "elapsed_ms": 6425.208}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.137235+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-30", "elapsed_ms": 6450.0527}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.160253+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-32", "elapsed_ms": 6472.6488}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.185080+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-33", "elapsed_ms": 6497.0552}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.209061+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-34", "elapsed_ms": 6520.5687}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.231900+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-35", "elapsed_ms": 6543.0691}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.256042+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-36", "elapsed_ms": 6566.8311}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.279581+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-37", "elapsed_ms": 6590.0043}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.303965+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-39", "elapsed_ms": 6613.6207}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.326539+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-40", "elapsed_ms": 6636.0575}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.350732+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-38", "elapsed_ms": 6660.7901}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.372349+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-41", "elapsed_ms": 6681.4472}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.396162+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-42", "elapsed_ms": 6704.7873}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.418016+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-43", "elapsed_ms": 6726.0766}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.441542+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-44", "elapsed_ms": 6749.0251}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.463286+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-45", "elapsed_ms": 6770.6812}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.486472+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-46", "elapsed_ms": 6793.4781}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.508686+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-47", "elapsed_ms": 6815.489}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.530608+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-48", "elapsed_ms": 6836.9895}
+{"kind": "stored", "utc": "2026-11-30T09:58:45.553199+00:00", "event_id": "25df3e3eb1a5419e9e5f576f7b166405-2-49", "elapsed_ms": 6859.1328}

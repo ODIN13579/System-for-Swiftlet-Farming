@@ -54,17 +54,17 @@ function formatDateTime(value?: string | null) {
   }).format(date)
 }
 
-export default function Dashboard({ onNavigateToAlerts }: { onNavigateToAlerts: () => void }) {
+export default function Dashboard({ onNavigateToAlerts, onOpenAlert }: { onNavigateToAlerts: () => void; onOpenAlert: (id: number) => void }) {
   const scope = useDeviceScope()
   return <>
     <DeviceSelectors />
     {scope.zoneId === undefined
       ? <p role={scope.error ? 'alert' : 'status'}>{scope.error || (scope.loading ? 'Đang tải...' : 'Chưa chọn khu vực.')}</p>
-      : <DashboardZone key={scope.zoneId + ':' + scope.device?.id} zoneId={scope.zoneId} onNavigateToAlerts={onNavigateToAlerts} />}
+      : <DashboardZone key={scope.zoneId + ':' + scope.device?.id} zoneId={scope.zoneId} onNavigateToAlerts={onNavigateToAlerts} onOpenAlert={onOpenAlert} />}
   </>
 }
 
-function DashboardZone({ zoneId, onNavigateToAlerts }: { zoneId: number; onNavigateToAlerts: () => void }) {
+function DashboardZone({ zoneId, onNavigateToAlerts, onOpenAlert }: { zoneId: number; onNavigateToAlerts: () => void; onOpenAlert: (id: number) => void }) {
   const { device, devices, loading, error, reload } = useDeviceScope()
   const [telemetry, setTelemetry] = useState<Telemetry | null>(null)
   const latestTime = useRef(-Infinity)
@@ -246,7 +246,7 @@ function DashboardZone({ zoneId, onNavigateToAlerts }: { zoneId: number; onNavig
       <div className="dashboard-grid">
         <DashboardAlerts
           zoneId={zoneId}
-          onOpenAlerts={onNavigateToAlerts}
+          onOpenAlerts={onNavigateToAlerts} onOpenAlert={onOpenAlert}
         />
 
       </div>

@@ -1,5 +1,78 @@
 # B3-30 — Kịch bản Alert từ Wokwi/ESP32
 
+## Lượt QA mới dùng broker 51889
+
+Giữ cấu hình cũ bên dưới để đọc bằng chứng lịch sử. Cho lượt mới, dùng PostgreSQL QA container `swiftletcare-source-qa-db` (55439) và broker `swiftletcare-source-qa-mqtt` (51889). Dùng DB mới có tên `swiftletcare_final_validation_wokwi_<digits>`. Backend cần profile local để seed, `MQTT_URL=tcp://127.0.0.1:51889`, `CONTROL_COMMANDS_ENABLED=true`, và credentials QA qua biến môi trường. Chạy Vite với `VITE_API_BASE_URL=http://localhost:<cổng Backend QA>` và `VITE_WS_BASE_URL=ws://localhost:<cổng Backend QA>`. Backend phải khai báo origin thật của Vite. Sau readiness UP, nạp [fixture QA](build3-wokwi-qa-fixture.sql) từ repo root.
+
+**Terminal Backend QA (PowerShell 7).** Chọn JAR mới từ Maven verify của branch hiện tại. Không dùng terminal đang chạy bài soak. Ghi tên DB đã tạo để dùng lại ở terminal staging.
+
+```powershell
+if ((docker port swiftletcare-source-qa-db 5432) -ne '127.0.0.1:55439' -or
+    (docker port swiftletcare-source-qa-mqtt 1883) -ne '127.0.0.1:51889') {
+    throw 'QA ports not mapped as expected'
+}
+if (netstat -ano | Select-String ':(18094|14180)\s+\S+\s+LISTENING' -Quiet) {
+    throw 'Expected free Backend/Vite QA ports 18094/14180'
+}
+$qaDb = 'swiftletcare_final_validation_wokwi_' + (Get-Date -Format yyyyMMddHHmmss)
+$env:DB_USERNAME = docker exec swiftletcare-source-qa-db printenv POSTGRES_USER
+$env:DB_PASSWORD = docker exec swiftletcare-source-qa-db printenv POSTGRES_PASSWORD
+docker exec swiftletcare-source-qa-db createdb -U $env:DB_USERNAME $qaDb
+if ($LASTEXITCODE) { throw 'Could not create QA database' }
+$env:DB_URL = "jdbc:postgresql://127.0.0.1:55439/$qaDb"
+$env:SPRING_PROFILES_ACTIVE = 'local'
+$env:LOCAL_RESET_PASSWORD = 'false'
+$env:LOCAL_ADMIN_PASSWORD = Read-Host 'Mật khẩu seed cho QA mới' -MaskInput
+$env:AI_SERVICE_KEY = [guid]::NewGuid().ToString('N')
+$env:JWT_SECRET = [guid]::NewGuid().ToString('N') + [guid]::NewGuid().ToString('N')
+$env:MQTT_URL = 'tcp://127.0.0.1:51889'
+$env:MQTT_CLIENT_ID = $qaDb
+$env:CONTROL_COMMANDS_ENABLED = 'true'
+$env:SERVER_ADDRESS = '127.0.0.1'
+$env:SERVER_PORT = '18094'
+$env:FRONTEND_ORIGINS = 'http://localhost:14180'
+$qaDb
+java -jar '<JAR Backend từ branch hiện tại>'
+```
+
+**Terminal Frontend QA.** Từ repo root, kiểm tra readiness rồi mở Vite.
+
+```powershell
+curl.exe -fsS http://localhost:18094/actuator/health/readiness
+if ($LASTEXITCODE) { throw 'Backend QA not ready' }
+$env:VITE_API_BASE_URL = 'http://localhost:18094'
+$env:VITE_WS_BASE_URL = 'ws://localhost:18094'
+npm.cmd --prefix frontend run dev -- --host localhost --port 14180 --strictPort
+```
+
+**Terminal staging.** Đặt `$qaDb` theo tên đã in trong terminal Backend QA.
+
+```powershell
+$dbUser = docker exec swiftletcare-source-qa-db printenv POSTGRES_USER
+Get-Content docs/tests/build3-wokwi-qa-fixture.sql -Raw |
+    docker exec -i swiftletcare-source-qa-db psql -X -U $dbUser -d $qaDb
+if ($LASTEXITCODE) { throw 'QA fixture failed' }
+$stage = Join-Path $env:TEMP ('wokwi-qa-' + [guid]::NewGuid())
+& ./scripts/stage-wokwi-qa.ps1 -Database $qaDb -DeviceId ESP32-LOCAL -OutputDirectory $stage
+$manifest = Get-Content "$stage/firmware-manifest.json" -Raw | ConvertFrom-Json
+$session = Join-Path $env:TEMP ('b3-30-' + [guid]::NewGuid())
+New-Item -ItemType Directory $session | Out-Null
+Copy-Item "$stage/firmware-manifest.json" $session
+```
+
+Mở thư mục staging trong VS Code và bật Wokwi. Dùng hai terminal tại repo root, đặt cùng đường dẫn `$session` đã tạo và đọc lại `$manifest = Get-Content "$session/firmware-manifest.json" -Raw | ConvertFrom-Json` trong từng terminal. App phải dùng cùng database/zone với giá trị trong manifest. Xác nhận simulator mở đúng dự án staging và hash của file trong `wokwi.toml`.
+
+```powershell
+# Terminal MQTT, trước khi kích hoạt ca
+& .venv/Scripts/python.exe -B scripts/capture-firmware-soak.py mqtt --driver paho --port 51889 --topic-base $manifest.topic --include-control --idle-seconds 420 --output "$session/mqtt.jsonl" --status "$session/mqtt-status.jsonl"
+# Terminal Serial
+& .venv/Scripts/python.exe -B scripts/capture-firmware-soak.py serial --port 4001 --wait-seconds 300 --output "$session/serial.log" --status "$session/serial-status.jsonl"
+```
+
+Chờ 9 SUBACK và RFC2217 attached trước khi chạy ca. Baseline cần heartbeat, Online, Telemetry, đúng một bản ghi PostgreSQL theo `event_id`, STORED và số đo khớp UI. Thử AUTO → MANUAL bằng UI, bật/tắt từng đầu ra, trả AUTO, chạy NETWORK OFF/ON rồi DHT OFF/ON. Lưu `command_id`, lệnh publish, ACK, State và DOM cho từng thao tác. Ca hết hạn dùng khoảng TTL theo contract và thu cả giờ SNTP. Đổi cấu hình trong UI, ghi version ở PostgreSQL, `cfg`, `cfg_ack` và UI. Kiểm tra offline trước khi cho phép báo APPLIED. Không dùng lệnh publish trực tiếp để thay bằng chứng của chuỗi bắt đầu từ UI.
+
+Chạy bảng bảy ca bên dưới. Khi chụp DevTools hoặc xuất dữ liệu, chỉ lưu timestamp, loại frame và ID trước khi chia sẻ. Dùng UTC của collector, `received_at`, `created_at/cleared_at`, thời điểm WS nhận cùng `alert_id` và lần DOM đầu xuất hiện. Đánh giá riêng thời gian Wokwi → Backend và Backend → DOM ≤5 giây. Chỉ chấm thao tác điều khiển đạt khi ACK và State của firmware khớp. Nộp manifest, Serial, MQTT JSONL, kết quả SELECT và bảng từng ca.
+
 **PARTIAL.** Phạm vi theo tài liệu phân công Build 3 và Jira master plan. Nghiệm thu cần Telemetry/State/Events do firmware thực trong Wokwi hoặc ESP32 phát, Alert do Backend tạo, và kiểm tra fail-safe AUTO khi DHT lỗi. Cần bàn giao video ngắn, Serial/MQTT, ảnh Alert và bảng Pass/Fail. Test Backend B3-10/B3-21 hỗ trợ đối chứng logic.
 
 ## Môi trường độc lập

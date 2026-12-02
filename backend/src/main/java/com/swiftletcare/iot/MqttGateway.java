@@ -182,6 +182,7 @@ public class MqttGateway implements MqttCallbackExtended {
   public void deliveryComplete(IMqttDeliveryToken token) {}
 
   public void messageArrived(String topic, MqttMessage message) {
+    long receivedNs = System.nanoTime();
     try {
       if (message.isRetained()) throw new IllegalArgumentException("Retained input rejected");
       if (message.getPayload().length > 16384)
@@ -196,6 +197,8 @@ public class MqttGateway implements MqttCallbackExtended {
           throw new IllegalArgumentException("Invalid telemetry");
         var result =
             ingestion.store(house, zone, p); // already committed, including duplicate verification
+        log.debug("Telemetry ingest eventId={} receivedNs={} acceptedNs={} inserted={}",
+            p.event_id(), receivedNs, System.nanoTime(), result.inserted());
         (result.inserted() ? telemetryCommitted : telemetryVerifiedReplay).increment();
         try {
           telemetryAcks.enqueue(

@@ -3,7 +3,8 @@
 | ID | Jira | Mức độ / Ưu tiên | Owner đề xuất | Trạng thái |
 | --- | --- | --- | --- | --- |
 | P3-MQTT-01 | B3-22, phối hợp B3-10/P4 | Cao / P1 | P4 Backend, P1 kiểm tra retry firmware | FIXED / VERIFIED QA |
-| P3-UI-02 | B3-20, B3-22, B3-53 | Cao / P1 | P5 Frontend | OPEN |
+| P3-UI-02 | B3-20, B3-22, B3-53 | Cao / P1 | P5 Frontend | VERIFIED QA cho Reports và PREDATOR; các loại Alert khác còn mở |
+| P5-REPORT-TZ | B3-53 | Trung bình / P2 | P5 Frontend | FIXED / VERIFIED QA |
 | P3-QA-03 | B3-21 | Trung bình / P2 | P3 QA | Có cách khắc phục |
 | P3-FIXTURE-04 | B3-20 | Trung bình / P2 | P3 QA | Đã sửa test fixture |
 | P3-QA-05 | B3-21 | Trung bình / P2 | P3 QA | Đã sửa cấu hình runner |
@@ -23,6 +24,10 @@
 - Expected Alert có ID live từ backend và CSV khớp API. Actual Alerts khởi tạo `initialAlerts`, Reports xuất `reportRows` cục bộ. Chưa đo được DOM cho cùng ID, CSV mẫu nghiệm thu lấy trực tiếp từ API.
 - Root cause là route React còn dùng fixture. P5 cần nối REST/WS và report API. Evidence [Alerts](../../frontend/src/pages/Alerts.tsx), [Reports](../../frontend/src/pages/Reports.tsx).
 
+## P5-REPORT-TZ — Tóm tắt lệch 7 giờ
+
+Edge timezone UTC, nhập khoảng 08:00–10:00 trong Reports. Expected cả bộ lọc, summary, JSON và CSV dùng UTC+7. Actual trước sửa summary hiển thị 15:00–17:00, trong khi API lấy đúng hai mẫu 20/30 °C. Chuỗi `datetime-local` chưa gắn offset khi đưa vào formatter. Dùng `toVietnamIso()` trước khi format. Đã đối chiếu DOM, JSON và CSV trên cùng database QA trong [báo cáo](build3-final-remediation-report.md).
+
 ## P3-QA-03 — Timezone JVM làm PostgreSQL từ chối kết nối
 
 - Windows + PostgreSQL 17 QA, chạy verify không có `-DargLine=-Duser.timezone=UTC`.
@@ -40,6 +45,8 @@
 - `DeviceEvents` ghi JSON ở INFO. Runner mới đặt INFO theo runner Build 2 và chạy lại assertion nguyên vẹn. Evidence [lượt UTC/WARN](evidence/build3-p3-20261126/verify-utc-warn-summary.txt).
 
 ## Current integration triage
+
+Lượt xác minh cuối có stage logs cho P3-MQTT-01, 150/150 ID đã lưu và ACK, phép đo p95 collector 6,70 giây. Độ trễ còn được theo dõi riêng với trạng thái PARTIAL cho NFR. P1-EXPIRY vẫn chờ correlation trên Wokwi. Lượt Edge mới dùng MQTT fixture cho ba loại Alert IoT và đã đạt ngưỡng DOM trên các mẫu đó. [Bằng chứng 30/11](nfr-build3-v2.md#xác-minh-có-instrumentation)
 
 | ID | Severity | Expected | Actual / reproduction | Evidence | Owner | Status |
 |---|---|---|---|---|---|---|

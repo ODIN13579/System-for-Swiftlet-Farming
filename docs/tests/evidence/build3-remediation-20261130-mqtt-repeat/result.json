@@ -1,0 +1,50 @@
+{
+  "environment": {
+    "started_utc": "2026-11-30T09:06:46.298853+00:00",
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpus": 12,
+    "python": "3.14.6",
+    "parameters": {
+      "output": "docs\\tests\\evidence\\build3-remediation-20261130-mqtt-repeat",
+      "mode": "mqtt-load",
+      "port": 51889,
+      "house": 1,
+      "zone": 1,
+      "cycles": 3,
+      "timeout": 20.0,
+      "individual_clients": true,
+      "test_broker_confirmed": true
+    }
+  },
+  "result": {
+    "devices": 50,
+    "publisher_connections": 50,
+    "cycles": 3,
+    "publish_errors": 0,
+    "duplicate_acks": 0,
+    "deadline_met": true,
+    "timeouts": 0,
+    "status": "PASS",
+    "broker_observed": {
+      "expected": 150,
+      "samples": 150,
+      "missing": 0,
+      "p50_ms": 4.3285,
+      "p95_ms": 5.411,
+      "max_ms": 6.1367,
+      "limit_ms": null,
+      "status": "MEASURED"
+    },
+    "stored_ack": {
+      "expected": 150,
+      "samples": 150,
+      "missing": 0,
+      "p50_ms": 5037.5438,
+      "p95_ms": 7099.1304,
+      "max_ms": 7313.9625,
+      "limit_ms": null,
+      "status": "MEASURED"
+    }
+  }
+}

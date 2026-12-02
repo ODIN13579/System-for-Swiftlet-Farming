@@ -1,5 +1,7 @@
 # B3-22 — NFR v2
 
+**Trạng thái mới nhất 30/11/2026: PARTIAL.** MQTT đã đạt độ đầy đủ cho burst 50 client. React DOM ≤5 giây đã đo với PREDATOR. Các mục FAIL và NOT TESTED bên dưới thuộc từng lượt lịch sử hoặc loại Alert chưa đo.
+
 Lượt 26/11/2026 dùng Windows 11 build 26200, Intel 12 logical CPU, Python 3.14.6, Java 21, PostgreSQL 17.11 và Mosquitto 2.1.2 trên Docker Desktop loopback. PostgreSQL `55435/p3_nfr`, MQTT `51885`, backend `18084`. Broker phục vụ fixture QA. Lượt tải đầu trùng một phần thời gian chạy suite tích hợp khác trên cùng broker; backend của hai lượt dùng DB riêng. Các lần đo Alert dùng cùng host làm nguồn UTC. MQTT/HTTP RTT dùng đồng hồ monotonic.
 
 | Nhóm đo | Mẫu | p50 ms | p95 ms | Max ms | Thiếu hoặc lỗi | Ngưỡng / trạng thái |
@@ -112,3 +114,34 @@ Maven verify UTC/INFO đạt **85 test, 0 fail, 0 error, 0 skip**. Integration I
 - Five isolated real Edge PREDATOR samples from Backend createdAt to first matching React DOM row: 106, 70, 82, 72, 88 ms. Linear interpolation p50 82 ms, p95 102.4 ms, max 106 ms. Same host clock, one worker, scoped House socket and REST verified by Alert ID. Each browser run verified snapshot display and invalid-token HTTP 401. This measures PREDATOR delivery only. [Browser log](evidence/build3-completion-alert-dom-20261127.txt)
 
 Overall B3-22 remains PARTIAL. Current device-to-DOM alert coverage, native notifications, video bandwidth and a representative load/latency profile remain open. The 5 s React target applies from Alert creation, independently of Telemetry ACK latency.
+
+## Đo lại ngày 30/11/2026
+
+Windows 11, Core i5-12450H, 12 luồng, Python 3.14.6. PostgreSQL QA 55439, MQTT QA 51889. Cùng 50 publisher và 3 mẫu gửi dồn mỗi publisher, deadline 20 giây.
+
+| Lượt | UTC bắt đầu | Broker p50 / p95 / max (ms) | STORED p50 / p95 / max (ms) | PostgreSQL / ACK |
+|---|---|---|---|---|
+| Có Edge chạy đồng thời | 09:05:08Z | 3,50 / 7,30 / 7,88 | 5.234,89 / 7.035,62 / 7.181,82 | 150/150 mỗi nguồn, tập ID khớp |
+| Sau khi Edge và Maven kết thúc | 09:06:46Z | 4,33 / 5,41 / 6,14 | 5.037,54 / 7.099,13 / 7.313,96 | 150/150 mỗi nguồn, tập ID khớp |
+
+Hai lượt có 0 timeout, 0 ACK trùng và 0 ACK thiếu commit của tập event_id được publish. Tỷ lệ ACK đạt theo bài tải. P95 7,10 giây gần với 7,45 giây trước đây và vẫn là rủi ro. Ngưỡng ≤5 giây chỉ áp dụng cho React DOM kể từ lúc tạo Alert.
+
+Lượt lặp cho thấy p95 từ timestamp payload tới `received_at` PostgreSQL khoảng 2.757 ms. Phần dư ước tính từ `received_at` đến collector có p95 khoảng 4.342 ms. `received_at` lấy từ `now()` trong transaction, nên phần dư gộp thời gian xử lý/commit DB còn lại, ACK queue, PUBACK và collector. Các p95 riêng được tính trên các phân phối khác nhau. Broker nhìn thấy payload trong khoảng 5 ms ở p95, nên chặng broker đầu không giải thích độ trễ nhiều giây. Gateway xử lý ingestion đồng bộ trong callback, và publisher có một ACK in-flight cùng vòng chờ 10 ms. Cần đo thêm commit → queued → publish → confirmed theo cùng ID để xác định phần nào nên tối ưu. Chưa thay giới hạn in-flight, timeout hay ngưỡng nghiệm thu.
+
+PREDATOR tới DOM trong lượt Reports/Workflow cuối trước fixture gallery đo **83 ms**, một mẫu độc lập với bộ năm mẫu trước đó. HTTP Snapshot theo JWT, 401 và quyền House được kiểm tra riêng. ENV_THRESHOLD, DEVICE_OFFLINE và SENSOR_FAULT tới React DOM cùng video bandwidth vẫn NOT TESTED trong lượt 30/11.
+
+[Lượt có Edge](evidence/build3-remediation-20261130-mqtt/result.json) · [Lượt lặp](evidence/build3-remediation-20261130-mqtt-repeat/result.json) · [Đối chiếu ID](evidence/build3-remediation-20261130-mqtt-repeat/reconciliation.json) · [Ước lượng theo từng ID](evidence/build3-remediation-20261130-mqtt-repeat/phase-estimates.csv)
+
+## Xác minh có instrumentation
+
+Burst riêng 50 client × 3 bản tin, 150 STORED, 0 timeout/trùng, p50/p95/max của collector **5.173/6.705/6.859 ms**, tính theo phương pháp collector hiện hành. Cùng một log monotonic JVM và cùng ID, p95 callback→commit **28,842 ms**, commit→queue **0,766 ms**, queue→gọi publish **3.278,397 ms**, gọi publish→PUBACK **5,192 ms**. Max gọi publish→PUBACK **2.779,876 ms**. Hàng đợi là chặng nội bộ đo được lớn nhất ở p95. Callback nhận được tính từ khi Paho gọi ứng dụng, nên chưa bao gồm thời gian message nằm trong Paho. Mỗi nhóm percentile tính riêng. Parser stage dùng nearest rank, nên p50 collector trong tệp stage có thể khác p50 nội suy của collector. Giữ nguyên retry, giới hạn một ACK in-flight, timeout và idempotency trong lượt đo. [MQTT evidence](evidence/build3-final-validation-20261130/mqtt/)
+
+Edge, MQTT, Backend và PostgreSQL QA thật, dùng thiết bị fixture thay cho ESP32 Wokwi. Mỗi dòng có **n=1**, p50/p95/max bằng cùng số đo. Mốc từ `createdAt` của Backend đến DOM lần đầu, có đối chiếu cùng ID trên WS và REST.
+
+| Alert | ID | p50 / p95 / max | Mốc ≤5 s |
+|---|---:|---|---|
+| ENV_THRESHOLD | 2 | 59 / 59 / 59 ms | Đạt mẫu QA |
+| DEVICE_OFFLINE | 3 | 102 / 102 / 102 ms | Đạt mẫu QA |
+| SENSOR_FAULT | 1 | 62 / 62 / 62 ms | Đạt mẫu QA |
+
+[Playwright](evidence/build3-final-validation-20261130/iot-dom-playwright.log) · [PostgreSQL](evidence/build3-final-validation-20261130/iot-dom-postgres.csv). B3-22 vẫn PARTIAL do thiếu tính đại diện, Wokwi thật và phép đo lưu lượng video.

@@ -1,6 +1,6 @@
 # B3-32 — Sơ đồ phần cứng mô phỏng
 
-**NOT PHYSICALLY VERIFIED.** Bảng dưới đây đối chiếu sơ đồ Wokwi với sketch và cấu hình `esp32dev` đã build. LED mô phỏng chỉ thể hiện lệnh GPIO. Trạng thái tiếp điểm và thiết bị thực cần được đo trên bàn thử. [Sơ đồ Wokwi](../../firmware/diagram.json) · [Sketch](../../firmware/src/sketch.ino) · [PlatformIO](../../firmware/platformio.ini) · [Log đối chiếu GPIO](../../firmware/.pio/build3-final-review/gpio-and-soak-tool.log)
+**NOT PHYSICALLY VERIFIED.** Bảng dưới đây đối chiếu sơ đồ Wokwi với sketch và hai cấu hình ESP32 đã build. LED mô phỏng thể hiện lệnh GPIO. Trạng thái tiếp điểm và thiết bị thực cần được đo trên bàn thử. [Sơ đồ Wokwi](../../firmware/diagram.json) · [Sketch](../../firmware/src/sketch.ino) · [PlatformIO](../../firmware/platformio.ini) · [Bằng chứng build](../tests/build3-final-remediation-report.md)
 
 | Linh kiện trong Wokwi | Đầu tín hiệu | ESP32 | Vai trò |
 | --- | --- | --- | --- |

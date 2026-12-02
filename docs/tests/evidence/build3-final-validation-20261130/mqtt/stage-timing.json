@@ -1,0 +1,30 @@
+﻿{
+  "samples": 150,
+  "backend_intervals": {
+    "callback_to_commit": {
+      "p50_ms": 16.711,
+      "p95_ms": 28.842,
+      "max_ms": 632.465
+    },
+    "commit_to_queue": {
+      "p50_ms": 0.491,
+      "p95_ms": 0.766,
+      "max_ms": 6.058
+    },
+    "queue_to_publish": {
+      "p50_ms": 2912.086,
+      "p95_ms": 3278.397,
+      "max_ms": 3328.521
+    },
+    "publish_call_to_puback": {
+      "p50_ms": 3.473,
+      "p95_ms": 5.192,
+      "max_ms": 2779.876
+    }
+  },
+  "collector_publish_to_stored": {
+    "p50_ms": 5161.909,
+    "p95_ms": 6704.787,
+    "max_ms": 6859.133
+  }
+}

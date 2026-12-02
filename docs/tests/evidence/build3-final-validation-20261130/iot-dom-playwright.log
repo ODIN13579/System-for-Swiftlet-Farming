@@ -1,0 +1,11 @@
+
+Running 1 test using 1 worker
+
+(node:42176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"type":"ENV_THRESHOLD","alertId":2,"zoneId":2,"createdAt":"2026-11-30T10:01:12.963891Z","domAt":"2026-11-30T10:01:13.022Z","elapsedMs":59}
+{"type":"DEVICE_OFFLINE","alertId":3,"zoneId":4,"createdAt":"2026-11-30T10:01:22.209263Z","domAt":"2026-11-30T10:01:22.311Z","elapsedMs":102}
+{"type":"SENSOR_FAULT","alertId":1,"zoneId":3,"createdAt":"2026-11-30T10:01:12.769812Z","domAt":"2026-11-30T10:01:12.831Z","elapsedMs":62}
+  ok 1 tests\build3-iot-dom.spec.ts:11:1 › MQTT-triggered IoT alerts reach the real House WebSocket and React DOM (12.2s)
+
+  1 passed (14.3s)

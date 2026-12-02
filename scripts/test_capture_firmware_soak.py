@@ -83,7 +83,7 @@ class CaptureFirmwareSoakTests(unittest.TestCase):
                 return self
 
             def lines(self):
-                yield "Subscribed (mid: 1): 1, 1, 1, 1, 1\n"
+                yield "Subscribed (mid: 1): 1, 1, 1, 1, 1, 1, 1, 1, 1\n"
                 self.stopped.wait(2)
 
             def __exit__(self, *unused):
@@ -96,12 +96,18 @@ class CaptureFirmwareSoakTests(unittest.TestCase):
                 self.stopped.set()
 
         args = SimpleNamespace(mosquitto_sub="mqtt", host="localhost", port=1883,
-                               topic_base="device", count=None, idle_seconds=0.10)
+                               topic_base="device", count=None, idle_seconds=0.10,
+                               include_control=True)
         journal = io.StringIO()
         with patch.object(capture.subprocess, "Popen", return_value=Subscriber()):
             with self.assertRaisesRegex(TimeoutError, "no MQTT payload"):
                 capture.capture_mqtt(args, io.BytesIO(), capture.CaptureStatus(journal, "mqtt", 15))
         self.assertEqual(json.loads(journal.getvalue())["event"], "subscribed")
+
+    def test_control_capture_keeps_soak_defaults(self):
+        self.assertEqual(capture.mqtt_topics(SimpleNamespace(include_control=False)), capture.MQTT_TOPICS)
+        self.assertEqual(capture.mqtt_topics(SimpleNamespace(include_control=True))[-4:],
+                         ("command", "command_ack", "cfg", "cfg_ack"))
 
     def test_mqtt_suback_and_rejected_codes_are_preserved(self):
         self.assertEqual(capture.mqtt_suback("Subscribed (mid: 1): 1, 128\n"), [1, 128])

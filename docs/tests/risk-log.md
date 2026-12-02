@@ -16,5 +16,7 @@
 
 - P1/P4: live Wokwi command expiry, seven alert scenarios and serial evidence require an operator session.
 - P2: confirm crossing labels and source independence, class-appropriate rat media and negative video duration before asserting accuracy or false alerts/hour.
-- P3/P4: STORED ACK p95 was 7.45 s in the latest shared-host load despite complete delivery. Repeat under controlled load and quantify buffering under reconnect.
+- P3/P4: STORED ACK p95 7.10 s sau khi Maven và Edge kết thúc, 150/150 khớp ID. Đo từng mốc commit/queue/publish/confirm trước khi tối ưu, và tiếp tục đo buffer dưới reconnect. [NFR 30/11](nfr-build3-v2.md#đo-lại-ngày-30112026)
 - Lead/GV: review P35/P36, threshold rationale, licenses, evaluation targets and freeze approval.
+
+- JVM monotonic instrumentation confirmed ACK queue wait as the largest measured internal stage at p95. Collector p95 was 6.70 s. Separate Paho callback/input buffering and the long PUBACK outlier from queue service time before choosing a scheduling change. [Stage timings](evidence/build3-final-validation-20261130/mqtt/stage-timing.json)

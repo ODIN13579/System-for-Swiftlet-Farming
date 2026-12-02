@@ -20,6 +20,8 @@ Giải nén riêng weights và video cần chạy từ gói P2. Ví dụ từ th
 
 Khi bật HTTP, cấu hình backend_base_url là origin Backend, giữ backend_api_url cho CountLog, và đặt AI_SERVICE_KEY qua môi trường. Snapshot và Event được giữ trong SQLite theo camera cho tới khi Backend xác nhận. Một tiến trình delivery cho mỗi outbox. Các lỗi 4xx vĩnh viễn giữ nguyên bản ghi để kiểm tra. Heartbeat dùng camera_id và source_ok theo Backend hiện tại. Heartbeat có source_ok=false ghi nhận nguồn ảnh không sẵn sàng. CAMERA_OFFLINE của Backend dựa trên mất heartbeat.
 
+Lượt smoke rat ngày 30/11/2026 giữ nguyên checkpoint, ngưỡng và gate. Phạm vi 80 frame đầu vẫn chưa tạo event rat. Hiệu năng độc lập theo nguồn, chất lượng rat và false alerts/hour chờ bộ dữ liệu được duyệt. [Evaluation](eval-v2.md)
+
 [Config BUILD 3](../../ai/configs/build3-cam.example.json) · [Tài liệu dataset](dataset.md) · [Kết quả thực nghiệm](eval-v2.md)
 
 ## Follow-up 2026-11-28

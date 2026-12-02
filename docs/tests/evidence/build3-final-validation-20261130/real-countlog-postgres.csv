@@ -1,0 +1,2 @@
+id,device_id,period_start,period_end,entry_count,exit_count,detect_count,aggregation_type
+1,2,2026-11-30 09:00:00+00,2026-11-30 10:00:00+00,0,0,15,HOURLY

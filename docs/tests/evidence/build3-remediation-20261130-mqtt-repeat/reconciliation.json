@@ -1,0 +1,7 @@
+{
+  "committed": 150,
+  "acks": 150,
+  "ackWithoutCommit": [],
+  "missingCommit": [],
+  "missingAck": []
+}

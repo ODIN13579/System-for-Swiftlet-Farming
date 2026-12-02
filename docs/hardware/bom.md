@@ -11,6 +11,7 @@
 | LED đỏ, xanh dương, vàng, xanh lá | 4 | Một LED cho mỗi đầu ra mô phỏng. | Chưa xác minh |
 | Điện trở hạn dòng LED | 4 | Bổ sung cho bàn thử LED rời, chọn theo mã LED và mức điện áp thực tế. | Chưa xác minh |
 | Breadboard, dây tín hiệu, cáp USB | 1 bộ | Phụ kiện cho bàn thử. | Chưa xác minh |
-| Cảm biến CO₂ thực và phần cứng đóng cắt tải | Chờ chọn | Cần danh sách mã hàng và thông số thiết bị thực để nghiệm thu. | Chưa xác minh |
+| Cảm biến CO₂ thực | Chờ chọn | Biến trở Wokwi chỉ tạo tín hiệu ADC giả lập. Cần xác nhận giao tiếp, dải đo và hiệu chuẩn theo linh kiện thật. | Chưa xác minh |
+| Kênh đóng cắt FAN, MIST, HEATER, AMPLIFIER | 4 kênh logic | Wokwi dùng LED. Mã module, firmware polarity, điện áp điều khiển và định mức theo từng tải cần người phụ trách phần điện xác nhận. | Chưa xác minh |
 
-Chưa đủ dữ liệu để lập tổng dự toán. Phần nghiệm thu hiện có gồm đối chiếu GPIO và build firmware. [Log đối chiếu GPIO](../../firmware/.pio/build3-final-review/gpio-and-soak-tool.log) · [Log PlatformIO](../../firmware/.pio/build3-final-review/firmware-build.log)
+Tạm tính hai mặt hàng có nguồn giá là **23.000 ₫**. Dự toán cả bộ còn thiếu các mã hàng và giá trong bảng. Đối chiếu GPIO và build hai cấu hình ESP32 được ghi trong báo cáo 30/11. [Báo cáo build](../tests/build3-final-remediation-report.md)

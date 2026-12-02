@@ -731,7 +731,7 @@ export default function Reports() {
           value={from && to ? 'Đã chọn' : 'Chưa chọn'}
           detail={
             from && to
-              ? `${formatTime(from)} – ${formatTime(to)}`
+              ? `${formatTime(toVietnamIso(from))} – ${formatTime(toVietnamIso(to))}`
               : 'Chọn thời gian để tra cứu'
           }
           accent="#8b79d9"

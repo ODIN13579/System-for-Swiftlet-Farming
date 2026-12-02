@@ -1,1 +1,1 @@
-video,frame,timestamp,direction,annotation_source,reviewed,note
+video_id,filename,resolution,fps,counting_line,frame_number,timestamp,direction,ground_truth_count,annotation_source,annotation_reviewer,review_status,note
