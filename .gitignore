@@ -16,3 +16,6 @@ ai/test_counting.py.bak
 /backend/.build/
 /.build/
 /backend/target/
+
+# Local environment secrets
+.env.local
